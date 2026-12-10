@@ -1,6 +1,6 @@
 # MyAibo
 
-> MyAibo (Hilisa Ventures Pvt Ltd) is a Bengaluru-based AI marketing and technology agency offering Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), SEO, content marketing, AI automation development, white-label development, and full-stack development for brands across India and globally.
+> MyAibo (Hillsa Ventures Pvt Ltd) is a Bengaluru-based AI marketing and technology agency offering Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), SEO, content marketing, AI automation development, white-label development, and full-stack development for brands across India and globally.
 
 ## Services
 
