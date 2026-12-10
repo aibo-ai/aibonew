@@ -2,7 +2,7 @@
 // Each section takes the cluster data + its layout config (see clusterConfig.js)
 // and renders the design variant the artboard picked.
 import { Link } from "react-router-dom";
-import { Crumb, BookButton, TextLink, SecHead, Statement, ArrowUpRight } from "@/components/print";
+import { Crumb, BookButton, TextLink, SecHead, Statement, ArrowUpRight, useHeading } from "@/components/print";
 import { splitHeadline } from "@/lib/splitHeadline";
 import "./cluster.css";
 
@@ -73,11 +73,11 @@ export function ClusterHero({ data, cfg, pillar, pillarShort, page }) {
   let body;
   if (v === 3) {
     body = (
-      <div className="row hero-b">
+      <div className={`row hero-b${cfg.statInFig ? " hb-fig" : ""}`}>
         <div className="hb-head">{kicker}{h1}</div>
-        <figure className="dev">{img}</figure>
+        <figure className="dev">{img}{cfg.statInFig && box}</figure>
         <div className="hb-lead">{lead}{actions}</div>
-        <div className="hb-stat">{box}</div>
+        {!cfg.statInFig && <div className="hb-stat">{box}</div>}
       </div>
     );
   } else if (v === 5) {
@@ -157,9 +157,9 @@ export function ClusterProblem({ data, cfg }) {
     case 0:
       inner = (
         <>
-          <div className="row">
-            <h2 className="sec-name side" id="h-problem">The problem</h2>
-            <div className="main">{stmt}</div>
+          <div className="hd hd-l">
+            <h2 className="sec-name" id="h-problem">The problem</h2>
+            {stmt}
           </div>
           <div className="problem">{q || <h4>{data.problemTitle}</h4>}{pp()}</div>
         </>
@@ -439,25 +439,23 @@ export function ClusterExtra({ extra, cfg }) {
   return (
     <section className={`sec ${x.ink} ${x.variant}`} aria-labelledby="h-extra">
       <div className="wrap">
-        <SecHead id="h-extra" name={extra.label} lead={h.lead} pay={h.pay} />
         {extra.failures ? (
-          <div className="row">
-            <div className="main">
-              {paras.map((t) => <p className="xlead" key={t.slice(0, 32)}>{t}</p>)}
-              <div className="xitems">
-                {extra.failures.map((t, i) => (
-                  <div className="xitem" key={t.slice(0, 32)}><p className="wn">{two(i + 1)}</p><p className="xd">{t}</p></div>
-                ))}
-              </div>
-              {(extra.after || []).map((t) => <p className="xclose" key={t.slice(0, 32)}>{t}</p>)}
+          <>
+            <SecHead id="h-extra" name={extra.label} lead={h.lead} pay={h.pay} />
+            {paras.map((t) => <p className="xlead" key={t.slice(0, 32)}>{t}</p>)}
+            <div className="xitems">
+              {extra.failures.map((t, i) => (
+                <div className="xitem" key={t.slice(0, 32)}><p className="wn">{two(i + 1)}</p><p className="xd">{t}</p></div>
+              ))}
             </div>
-          </div>
+            {(extra.after || []).map((t) => <p className="xclose" key={t.slice(0, 32)}>{t}</p>)}
+          </>
         ) : (
-          <div className="row">
+          <SecHead id="h-extra" name={extra.label} lead={h.lead} pay={h.pay}>
             {paras.map((t) => (
-              <p className="main xp" key={t.slice(0, 32)}>{x.variant === "x3" ? <span>{t}</span> : t}</p>
+              <p className="xp" key={t.slice(0, 32)}>{x.variant === "x3" ? <span>{t}</span> : t}</p>
             ))}
-          </div>
+          </SecHead>
         )}
       </div>
     </section>
@@ -467,6 +465,7 @@ export function ClusterExtra({ extra, cfg }) {
 /* ──────────────────────────── RELATED ──────────────────────────── */
 
 export function ClusterRelated({ items, cfg }) {
+  const relCentred = useHeading("h-rel") === "c";
   if (!items.length) return null;
   const v = cfg.related;
   const grid = `related${items.length === 1 ? " one" : ""}`;
@@ -526,7 +525,7 @@ export function ClusterRelated({ items, cfg }) {
       <div className="wrap">
         <SecHead id="h-rel" name="Related services" lead="Works best" pay="together." />
         {list}
-        <p className="modular">modular: start here, plug in the rest ↓</p>
+        <p className={relCentred ? "modular tc" : "modular"}>modular: start here, plug in the rest ↓</p>
       </div>
     </section>
   );

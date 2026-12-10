@@ -66,7 +66,6 @@ export default function HomeMarketing() {
               </div>
             </div>
           </figure>
-          <p className="surf-note"><b>62%</b> of users trust this answer over page-1 links <ArrowUpRight small /></p>
         </div>
       </div>
 

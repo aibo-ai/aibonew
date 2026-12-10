@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { useParams } from "react-router-dom";
 import { Helmet } from "react-helmet";
 import { PrintPage, Faq, CtaSection } from "@/components/print";
+import { HEADINGS } from '@/components/print/headings';
 import {
   PillarHero, PillarWhy, PillarAudit, PillarServices, PillarApproach,
   PillarProcess, PillarDeliverables, PillarOutcomes,
@@ -96,7 +97,7 @@ export default function ServicePage() {
         {faqLd && <script type="application/ld+json">{JSON.stringify(faqLd)}</script>}
       </Helmet>
 
-      <PrintPage className={`pg-pillar pl-${slug}`}>
+      <PrintPage className={`pg-pillar pl-${slug}`} headings={HEADINGS[slug]}>
         <PillarHero cfg={cfg} data={data} clusters={clusters} slug={slug} page={page} />
         <PillarWhy cfg={cfg} data={data} />
         <PillarAudit audit={cfg.audit} />

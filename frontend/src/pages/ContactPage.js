@@ -1,5 +1,6 @@
 import SEO from '@/components/SEO';
 import { PrintPage, Crumb, SecHead, CtaSection } from '@/components/print';
+import { HEADINGS } from '@/components/print/headings';
 import ContactInfoPanel from '@/components/contact/ContactInfoPanel';
 import ContactForm from '@/components/contact/ContactForm';
 import '@/components/print/company/contact.css';
@@ -12,7 +13,7 @@ export default function ContactPage() {
         description="Ready to grow? Book a free 30-minute strategy session. No commitment — just clarity on your highest-impact marketing or technology move."
         path="/contact"
       />
-      <PrintPage className="pg-contact">
+      <PrintPage className="pg-contact" headings={HEADINGS.contact}>
         <div data-testid="contact-page">
           {/* Hero */}
           <section className="hero-c" aria-labelledby="h-hero">

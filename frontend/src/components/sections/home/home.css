@@ -13,7 +13,7 @@ main.ph {
   --ph-shadow: rgba(15, 10, 30, 0.10);
   --ph-shadow-soft: rgba(15, 10, 30, 0.05);
   --ph-serif: "Castoro", "Iowan Old Style", Georgia, serif;
-  --ph-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ph-sans: "Wix Madefor Text", "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s5: 48px; --s6: 64px; --s7: 96px; --s8: 128px;
   --gutter: 24px;
   --measure: 1200px;
@@ -147,13 +147,6 @@ main.ph {
 .ph .sources .n { color: var(--ph-muted); font-variant-numeric: tabular-nums; }
 .ph .rate-n { display: flex; align-items: center; gap: 4px; margin-block: 4px; font-family: var(--ph-serif); font-size: 38px; line-height: 1.1; color: var(--purple); font-variant-numeric: lining-nums; }
 .ph .rate-n .ic { width: 22px; height: 22px; }
-.ph .surf-note {
-  grid-column: 7 / span 5; justify-self: start; display: flex; align-items: center; gap: 8px; margin-top: var(--s2); padding: 8px 14px;
-  font-size: 15px; font-weight: 500; color: #fff; background-color: var(--dark);
-  box-shadow: 0 1px 2px var(--ph-shadow), 0 12px 28px var(--ph-shadow-soft);
-}
-.ph .surf-note b { color: var(--acc); font-weight: 600; }
-.ph .surf-note .ic { color: var(--acc); }
 
 .ph .svc-grid { margin-top: var(--s7); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s6) var(--gutter); }
 .ph .svc { display: flex; flex-direction: column; gap: var(--s2); min-width: 0; }
@@ -239,7 +232,7 @@ main.ph {
 
 @media (max-width: 1024px) {
   .ph .svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .ph .answer, .ph .surf-note { grid-column: 5 / span 8; }
+  .ph .answer { grid-column: 5 / span 8; }
 }
 
 @media (max-width: 900px) {
@@ -249,7 +242,7 @@ main.ph {
   .ph .tech-sun { width: min(360px, 100%); justify-self: center; }
   .ph .seedling { width: min(320px, 80%); justify-self: center; }
   .ph .surf-in { position: relative; padding-inline: var(--pad); margin-top: calc(-1 * var(--s6)); }
-  .ph .answer, .ph .surf-note { grid-column: 1 / -1; }
+  .ph .answer { grid-column: 1 / -1; }
   .ph .why-grid, .ph .posts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ph .quote blockquote, .ph .quote figcaption { grid-column: 1 / -1; padding-left: var(--s3); }
   .ph .quote-disc { left: 0; }
@@ -262,4 +255,72 @@ main.ph {
   .ph .answer { padding: var(--s3); }
   .ph .sec { padding-block: var(--s7); }
   .ph .quote { min-height: 360px; }
+}
+
+/* ===== Alternate layout: section labels kept for screen readers only, alignment chosen per section ===== */
+.ph .sec .sec-name { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* clients: "Trusted by" sits close under the hero, the names run as one moving line */
+.ph .hero { padding-bottom: calc(var(--s6) + var(--s2)); }
+.ph .clients { padding-block: 0 var(--s6); }
+.ph .clients .sec-name { font-size: 22px; }
+.ph .clients-head { position: relative; display: flex; align-items: center; justify-content: center; min-height: 44px; }
+.ph .tick-toggle { position: absolute; right: var(--pad); top: 0; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; font-size: 13px; color: var(--ph-muted); cursor: pointer; }
+.ph .tick-toggle:hover { color: var(--ph-ink); }
+.ph .tick-in { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.ph .tick-toggle:has(.tick-in:checked) { color: var(--purple); font-weight: 500; }
+.ph .tick-toggle:has(.tick-in:focus-visible) { outline: 2px solid var(--purple); outline-offset: 3px; }
+.ph .ticker { margin-top: var(--s2); overflow: hidden; -webkit-mask-image: linear-gradient(90deg, rgba(0,0,0,0), #000 12%, #000 88%, rgba(0,0,0,0)); mask-image: linear-gradient(90deg, rgba(0,0,0,0), #000 12%, #000 88%, rgba(0,0,0,0)); }
+.ph .track { display: flex; width: max-content; animation: ph-ticker 36s linear infinite; }
+.ph .ticker:hover .track, .ph .clients:has(.tick-in:checked) .track { animation-play-state: paused; }
+.ph .ticker .client-list { grid-column: auto; flex: none; flex-wrap: nowrap; gap: 0; white-space: nowrap; }
+.ph .ticker .client-list li { display: flex; align-items: center; }
+.ph .ticker .client-list li::after { content: ""; width: 6px; height: 6px; margin-inline: var(--s4); border-radius: 50%; background: var(--purple); }
+@keyframes ph-ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .ph .track { animation: none; width: auto; justify-content: center; }
+  .ph .track .client-list { flex-wrap: wrap; justify-content: center; row-gap: var(--s1); white-space: normal; padding-inline: var(--pad); }
+  .ph .track .client-list[aria-hidden="true"], .ph .tick-toggle { display: none; }
+  .ph .ticker { -webkit-mask-image: none; mask-image: none; }
+}
+
+@media (min-width: 901px) {
+  /* practice: heading centred over the two practices */
+  .ph #practice .main { grid-column: 1 / -1; }
+  .ph #practice .statement, .ph #practice .intro { text-align: center; }
+  .ph #practice .intro { margin-inline: auto; }
+  .ph #practice .duo { max-width: 1040px; margin-inline: auto; }
+
+  /* marketing: heading on the left, its supporting figure on the right of the same line */
+  .ph #marketing .main { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); align-items: end; }
+  .ph #marketing .statement { grid-column: 1 / span 8; }
+  .ph #marketing .intro { grid-column: 9 / span 4; margin-top: 0; padding-bottom: 6px; }
+
+  /* technology: the argument set left against the paper sun */
+  .ph #technology .row { align-items: center; }
+  .ph #technology .tech-main { grid-column: 1 / span 7; }
+
+  /* why: heading as a rail on the left, the reasons beside it */
+  .ph #why .wrap { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); align-items: start; }
+  .ph #why .wrap > .row { grid-column: 1 / span 4; display: block; position: sticky; top: var(--s6); }
+  .ph #why .why-grid { grid-column: 5 / span 8; margin-top: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s6) var(--s5); }
+
+  /* results: numbers and quote, both centred */
+  .ph #case-studies .main { grid-column: 1 / -1; }
+  .ph #case-studies .statement, .ph #case-studies .results-col { text-align: center; }
+  .ph #case-studies .stat-c { margin-inline: auto; }
+  .ph #case-studies .quote { text-align: center; }
+  .ph #case-studies .quote blockquote, .ph #case-studies .quote figcaption { grid-column: 2 / span 10; }
+  .ph #case-studies .quote blockquote p { margin-inline: auto; }
+  .ph #case-studies .quote-disc { left: 50%; transform: translate(-50%, -50%); }
+
+  /* insights: heading on the left, the link to all articles at the far right */
+  .ph #insights .main { grid-column: 1 / -1; display: flex; align-items: flex-end; justify-content: space-between; gap: var(--s4); }
+  .ph #insights .intro { margin-top: 0; }
+
+  .ph #start .cta-title { margin-top: 0; }
+}
+@media (max-width: 900px) {
+  .ph .tick-toggle { position: static; }
+  .ph .clients-head { justify-content: space-between; }
 }

@@ -2,6 +2,7 @@ import { useEffect, useState, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '@/components/SEO';
 import { PrintPage, Crumb, SecHead, CtaSection, ArrowRight } from '@/components/print';
+import { HEADINGS } from '@/components/print/headings';
 import { BACKEND_URL } from '@/lib/constants';
 import { blogPath } from '@/lib/slug';
 import '@/components/print/company/blog.css';
@@ -67,7 +68,7 @@ export default function BlogsPage() {
         description="Expert perspectives on GEO, AEO, SEO, AI automation, and full-stack development from the team building systems that actually compound."
         path="/blogs"
       />
-      <PrintPage className="pg-blogs">
+      <PrintPage className="pg-blogs" headings={HEADINGS.blogs}>
         {/* Hero */}
         <section className="hero-b" aria-labelledby="h-hero">
           <div className="wrap">

@@ -1,12 +1,12 @@
 /* "Print room" page system, ported from the design's shared stylesheet (pr.css).
    Everything is scoped under .pr and every custom property is prefixed --pr-
    (design var --x is --pr-x here) so nothing leaks into nav, footer or shadcn UI.
-   Brand colours map to the site tokens in index.css. Display: Castoro; text: DM Sans. */
+   Brand colours map to the site tokens in index.css. Display: Castoro; text: Wix Madefor Text. */
 .pr{--pr-purple:var(--purple); --pr-amber:var(--acc); --pr-midnight:var(--dark); --pr-plum:var(--dark-surface); --pr-lavender:var(--off-white); --pr-grey:#7f7f7f; --pr-white:#ffffff;
   --pr-muted-light:#6f6f6f; --pr-muted-dark:#b3abcc; --pr-line:rgba(15,10,30,0.14); --pr-line-dark:rgba(255,255,255,0.16);
   --pr-shadow:rgba(15,10,30,0.10); --pr-shadow-soft:rgba(15,10,30,0.05);
   --pr-ink:var(--pr-midnight); --pr-ink-muted:var(--pr-muted-light); --pr-accent:var(--pr-purple); --pr-on-accent:var(--pr-white); --pr-highlight:var(--pr-amber); --pr-on-highlight:var(--pr-midnight);
-  --pr-serif:"Castoro","Iowan Old Style",Georgia,serif; --pr-sans:"DM Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --pr-serif:"Castoro","Iowan Old Style",Georgia,serif; --pr-sans:"Wix Madefor Text","DM Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --pr-s1:8px; --pr-s2:16px; --pr-s3:24px; --pr-s4:32px; --pr-s5:48px; --pr-s6:64px; --pr-s7:96px; --pr-s8:128px; --pr-gutter:24px; --pr-measure:1200px; --pr-pad:clamp(16px,4vw,48px); --pr-r-sm:0; --pr-r-pill:999px;}
 .pr{font-family:var(--pr-sans);color:var(--pr-ink);background-color:var(--pr-lavender);background-image:url("../assets/print/paper.webp");background-size:256px 256px;font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
 .pr *,.pr *::before,.pr *::after{box-sizing:border-box}
@@ -49,7 +49,7 @@
 .pr .nav-item:hover{color:var(--pr-accent)}
 .pr .crumb{font-size:14px;color:var(--pr-ink-muted);display:flex;flex-wrap:wrap;gap:6px}
 .pr .crumb span+span::before{content:"/";margin-right:6px;color:var(--pr-grey)}
-.pr .kicker{font-size:clamp(17px,1.4vw,20px);font-weight:600;color:var(--pr-accent)}
+.pr .kicker{font-size:15px;font-weight:500;color:var(--pr-accent)}
 .pr .dark .kicker{color:var(--pr-white)}
 .pr .display{font-family:var(--pr-serif);font-size:clamp(42px,5vw,72px);line-height:1;font-weight:400;letter-spacing:-.02em;overflow-wrap:break-word;min-width:0;text-wrap:balance}
 .pr .statement{font-family:var(--pr-serif);font-size:clamp(34px,3.8vw,54px);line-height:1.06;font-weight:400;letter-spacing:-.015em;overflow-wrap:break-word;min-width:0;text-wrap:balance}
@@ -72,7 +72,7 @@
 .pr .terms{margin-top:var(--pr-s3);display:flex;flex-wrap:wrap;gap:var(--pr-s2);font-size:14px;color:var(--pr-ink-muted)}
 .pr .terms span+span{border-left:1px solid var(--pr-line);padding-left:var(--pr-s2)}
 .pr .dark .terms span+span{border-left-color:var(--pr-line-dark)}
-.pr .card{background:var(--pr-white);border-radius:var(--pr-r-sm);padding:var(--pr-s4);box-shadow:0 1px 2px var(--pr-shadow),0 18px 40px var(--pr-shadow-soft);color:var(--pr-midnight)}
+.pr .card{background-color:var(--pr-white);background-image:url("../assets/print/paper.webp");background-size:256px 256px;border-radius:var(--pr-r-sm);padding:var(--pr-s4);box-shadow:0 1px 2px var(--pr-shadow),0 18px 40px var(--pr-shadow-soft);color:var(--pr-midnight)}
 .pr .card .n,.pr .card .stat-c{color:var(--pr-muted-light)}
 .pr .bigstat{display:flex;flex-direction:column;gap:var(--pr-s1);max-width:34ch}
 .pr .bigstat .stat-n{font-size:clamp(56px,6vw,88px)}
@@ -95,7 +95,7 @@
 .pr .svcs{margin-top:var(--pr-s6);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--pr-s6) var(--pr-gutter)}
 .pr .svc{display:flex;flex-direction:column;gap:var(--pr-s2);min-width:0}
 .pr .svc-top{display:flex;align-items:center;justify-content:space-between}
-.pr .icon-link{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--pr-line);background-color:var(--pr-white);color:var(--pr-midnight);transition:transform .2s ease}
+.pr .icon-link{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--pr-line);background-color:var(--pr-white);background-image:url("../assets/print/paper.webp");background-size:256px 256px;color:var(--pr-midnight);transition:transform .2s ease}
 .pr .icon-link:hover{transform:rotate(-8deg);border-color:var(--pr-midnight)}
 .pr .svc h4{font-family:var(--pr-serif);font-size:28px;line-height:1.15;font-weight:400}
 .pr .svc p{font-size:15px;line-height:1.55;color:var(--pr-ink-muted)}
@@ -195,3 +195,20 @@
 .pr .q h4 button{all:unset;box-sizing:border-box;display:flex;width:100%;justify-content:space-between;gap:var(--pr-s3);cursor:pointer;min-height:44px;align-items:flex-start}
 .pr .q h4 button:focus-visible{outline:2px solid var(--pr-accent);outline-offset:3px}
 .pr .q p[hidden]{display:none}
+
+/* ── Section headings (design revision) ───────────────────────────────── */
+/* Section labels are no longer shown (kept for screen readers); each heading is
+   centred (.hd-c), left (.hd-l), or split with its supporting text (.hd-s). */
+.pr .sec-name{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pr .sec .sec-name+.statement,.pr .cta-copy .sec-name+.cta-title{margin-top:0}
+.pr .hd{min-width:0} .pr .hd-c{text-align:center} .pr .hd-c .intro{margin-inline:auto}
+.pr .hd-s{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--pr-gutter);align-items:end} .pr .hd-s.hd-top{align-items:start}
+.pr .hd-s .statement{grid-column:1/span 7;min-width:0} .pr .hd-s .hd-x{grid-column:8/span 5;min-width:0} .pr .hd-s .hd-x>:first-child{margin-top:0}
+.pr .faq-c{display:block} .pr .faq-c .faq-side{text-align:center} .pr .faq-c .faq-side .intro{margin-inline:auto} .pr .faq-c .faq-side .actions{justify-content:center} .pr .faq-c .faq-list{max-width:880px;margin:var(--pr-s5) auto 0}
+.pr .quote.qc{text-align:center} .pr .quote.qc blockquote,.pr .quote.qc figcaption{grid-column:2/span 10} .pr .quote.qc blockquote p{margin-inline:auto;max-width:30ch} .pr .quote.qc figcaption{justify-content:center} .pr .quote.qc .quote-disc{left:50%;transform:translate(-50%,-50%)}
+.pr .then.tc,.pr .modular.tc,.pr .tc{text-align:center} .pr .svcs.sc2{grid-template-columns:repeat(2,minmax(0,400px));justify-content:center} .pr .svcs.sc4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.pr .hd-c+.results4{text-align:center} .pr .hd-c+.results4 .stat-c{margin-inline:auto} .pr .outcomes.tc{text-align:center} .pr .outcomes.tc .stat-c{margin-inline:auto}
+/* white boxes on white paper: thinner grain so the box reads a shade lighter than the page */
+.pr .paper-white .card,.pr .paper-white .box,.pr .paper-white .sheet,.pr .paper-white .fphase,.pr .paper-white .poster .pic,.pr .paper-white .tag,.pr .rel .icon-link{background-image:linear-gradient(rgba(255,255,255,.7),rgba(255,255,255,.7)),url("../assets/print/paper.webp");background-size:auto,256px 256px}
+@media (max-width:1024px){.pr .svcs.sc4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.pr .svcs.sc2,.pr .svcs.sc4{grid-template-columns:minmax(0,1fr)} .pr .hd-s{display:block} .pr .hd-s .hd-x>:first-child{margin-top:var(--pr-s3)} .pr .quote.qc blockquote,.pr .quote.qc figcaption{grid-column:1/-1;padding-left:0}}

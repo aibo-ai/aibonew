@@ -88,15 +88,15 @@ function SolutionsDropdown({ onNavigate }) {
   );
 }
 
-// Mirrors the live site's nav: Solutions ▾ · Resources ▾ · About Us · Contact Us
+// Mirrors the live site's nav: Solutions ▾ · Resources ▾ · About us · Contact us
 const RESOURCES = [
   { label: 'Blogs', to: '/blogs', note: 'Insights on GEO, AEO, SEO and AI engineering' },
   { label: 'Case Studies', to: '/case-studies', note: 'Real client outcomes across both practices' },
 ];
 
 const NAV_LINKS = [
-  { label: 'About Us', to: '/about' },
-  { label: 'Contact Us', to: '/contact' },
+  { label: 'About us', to: '/about' },
+  { label: 'Contact us', to: '/contact' },
 ];
 
 function ResourcesDropdown({ onNavigate }) {

@@ -90,6 +90,7 @@ const C = {
     alt: 'A magnifying glass over a printed checklist, one box marked in amber.',
   },
   'agentic-workflow-consulting': {
+    statInFig: true,
     hero: 3, problem: 3, work: 1, frame: 6, related: 6,
     pay: 'Autonomous Business Operations', stat: '45-minute', long: true,
     alt: 'One printed node branching to three, with an amber result under the middle one.',
@@ -100,7 +101,7 @@ const C = {
     alt: 'A printed workflow of linked square nodes ending in an amber dot.',
   },
   'ai-native-generative-ui-development': {
-    hero: 1, problem: 1, work: 6, frame: 3, related: 5,
+    hero: 1, problem: 1, work: 1, frame: 3, related: 5,
     pay: 'From Day One',
     alt: 'Printed interface blocks with an amber sparkle on the main panel.',
   },

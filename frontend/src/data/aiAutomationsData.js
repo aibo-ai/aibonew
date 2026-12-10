@@ -4,7 +4,7 @@ export const aiAutomationsData = {
   pageTitle: 'AI Automations',
   eyebrow: 'AI Automations \u00b7 Scale operations, not headcount.',
   headline: "Your business runs 24/7. Your team shouldn\u2019t have to.",
-  subheadline: "We build custom AI agents that handle the repetitive, the time-sensitive, and the high-volume so that you can people can focus on work that actually needs them.",
+  subheadline: "We build custom AI agents that handle the repetitive, the time-sensitive, and the high-volume so that your people can focus on work that actually needs them.",
   ctaSecondary: 'See What We Automate',
   intro: {
     label: 'The Problem',
@@ -44,15 +44,15 @@ export const aiAutomationsData = {
     ],
   },
   deepDiveCards: [
-    { title: 'AIAA Operational Auditing', slug: 'aiaa-operational-auditing', body: 'Audits your operations before automating the wrong workflows — fixing the process first, since automation multiplies whatever it wraps.', stat: '30–40% of "requires judgment" steps often turn out to be fully automatable' },
+    { title: 'AIAA Operational Auditing', slug: 'aiaa-operational-auditing', body: 'Audits your operations before automating the wrong workflows: fixing the process first, since automation multiplies whatever it wraps.', stat: '30–40% of "requires judgment" steps often turn out to be fully automatable' },
     { title: 'Agentic Workflow & Multi-Agent Orchestration', slug: 'agentic-workflow-consulting', body: 'Multi-agent systems that plan, delegate, execute, and verify without sequential handoffs.', stat: 'Well-architected systems turn hours-long analyst workflows into 45-minute autonomous runs' },
-    { title: 'Production-Grade n8n Automation', slug: 'n8n-automation-services', body: 'Self-hosted, production-grade n8n infrastructure — the cost efficiency of open source without the operational overhead.', stat: 'Teams typically retire 30–50% of manual data entry and classification within 90 days' },
+    { title: 'Production-Grade n8n Automation', slug: 'n8n-automation-services', body: 'Self-hosted, production-grade n8n infrastructure: the cost efficiency of open source without the operational overhead.', stat: 'Teams typically retire 30–50% of manual data entry and classification within 90 days' },
   ],
   pillarFaq: [
-    { q: 'How do you decide what to automate first?', a: 'That’s the explicit job of the audit phase (see our AIAA Operational Auditing service below) — scoring candidates on feasibility, business impact, and ROI rather than automating whatever’s easiest or most requested.' },
-    { q: 'Will this replace people on our team?', a: 'The consistent framing across our case studies is capacity multiplication, not headcount reduction — e.g. 3× sales capacity without adding sales staff, freeing senior people from lowest-value work rather than replacing them.' },
-    { q: "What's the difference between this and the n8n or multi-agent subpages below?", a: 'This pillar page covers the end-to-end discovery-to-deployment process; the subpages go deep on specific build approaches — auditing before automating, multi-agent orchestration for complex operations, and n8n specifically for self-hosted infrastructure.' },
-    { q: 'How fast do we see results?', a: 'Build happens in two-week sprints with working software at every checkpoint — you see progress within weeks, not months, though full ROI (like the 96% scoring accuracy or 70% effort reduction) compounds as agents are tuned post-launch.' },
+    { q: 'How do you decide what to automate first?', a: 'That’s the explicit job of the audit phase (see our AIAA Operational Auditing service below): scoring candidates on feasibility, business impact, and ROI rather than automating whatever’s easiest or most requested.' },
+    { q: 'Will this replace people on our team?', a: 'The consistent framing across our case studies is capacity multiplication, not headcount reduction: e.g. 3× sales capacity without adding sales staff, freeing senior people from lowest-value work rather than replacing them.' },
+    { q: "What's the difference between this and the n8n or multi-agent subpages below?", a: 'This pillar page covers the end-to-end discovery-to-deployment process; the subpages go deep on specific build approaches: auditing before automating, multi-agent orchestration for complex operations, and n8n specifically for self-hosted infrastructure.' },
+    { q: 'How fast do we see results?', a: 'Build happens in two-week sprints with working software at every checkpoint: you see progress within weeks, not months, though full ROI (like the 96% scoring accuracy or 70% effort reduction) compounds as agents are tuned post-launch.' },
   ],
   deliverables: {
     label: 'What We Automate',
@@ -99,7 +99,7 @@ export const aiAutomationsData = {
   },
   finalCta: {
     headline: 'Ready to automate what\u2019s holding you back?',
-    body: "Start with a free automation audit. We\u2019ll identify your three highest-impact automation opportunities \u2014 and show you exactly what they\u2019d look like.",
+    body: "Start with a free automation audit. We\u2019ll identify your three highest-impact automation opportunities, and show you exactly what they\u2019d look like.",
     ctaSecondary: 'Book a Free Automation Audit',
   },
 };

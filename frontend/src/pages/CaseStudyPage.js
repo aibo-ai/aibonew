@@ -2,6 +2,7 @@ import { useEffect, useState, useCallback } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import SEO from '@/components/SEO';
 import { PrintPage, Crumb, SecHead, Statement, CtaSection } from '@/components/print';
+import { HEADINGS } from '@/components/print/headings';
 import {
   metricLabel,
   splitMetrics,
@@ -84,13 +85,12 @@ function StaticCaseStudy({ study }) {
       <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
       <CaseStudyView
         path={path}
-        crumb={study.client}
-        title={study.title}
+        crumb={study.industry}
+        title={heading}
         excerpt={study.excerpt}
         industry={study.industry}
         service={study.service}
         client="Confidential"
-        clientLine={study.client}
         stats={study.stats.map((s) => ({ num: s.num, label: s.label, cap: s.cap }))}
         statsPay={study.statsHeading}
         challenge={study.challenge}
@@ -137,7 +137,7 @@ function CmsCaseStudy({ id }) {
 
   if (loading) {
     return (
-      <PrintPage className="pg-case">
+      <PrintPage className="pg-case" headings={HEADINGS["case-study"]}>
         <section className="pr-state" role="status">
           <div className="wrap"><p className="lead">Loading&hellip;</p></div>
         </section>
@@ -147,7 +147,7 @@ function CmsCaseStudy({ id }) {
 
   if (error || !study) {
     return (
-      <PrintPage className="pg-case">
+      <PrintPage className="pg-case" headings={HEADINGS["case-study"]}>
         <section className="pr-state" aria-labelledby="h-nf">
           <div className="wrap">
             <p className="kicker">404</p>
@@ -226,7 +226,7 @@ function CaseStudyView({
   const hasOutcome = Boolean(funnel) || resultProse.length > 0 || bullets.length > 0 || Boolean(content) || Boolean(insight);
 
   return (
-    <PrintPage className="pg-case">
+    <PrintPage className="pg-case" headings={HEADINGS["case-study"]}>
       {/* Hero: the headline beside two printed discs (or the study's own image) */}
       <section className="hero-cd" aria-labelledby="h-hero">
         <div className="wrap">
@@ -277,8 +277,8 @@ function CaseStudyView({
               {stats.map((s) => (
                 <div className="stat" key={s.label}>
                   <p className="stat-n">{s.num}</p>
-                  <p className="stat-c">{s.label}</p>
                   {s.cap && <p className="stat-sub">{s.cap}</p>}
+                  <p className="stat-c">{s.label}</p>
                 </div>
               ))}
             </div>
@@ -290,10 +290,10 @@ function CaseStudyView({
       {challenge.length > 0 && (
         <section className="sec" id="challenge" aria-labelledby="h-ch">
           <div className="wrap">
-            <div className="row">
-              <h2 className="sec-name side" id="h-ch">The challenge</h2>
-              <div className="main">
-                <h3 className="statement">Where it stood.</h3>
+            <div className="hd hd-s hd-top">
+              <h2 className="sec-name" id="h-ch">The challenge</h2>
+              <h3 className="statement">Where it stood.</h3>
+              <div className="hd-x">
                 <div className="cs-prose">
                   {challenge.map((p, i) => <p key={i}>{p}</p>)}
                 </div>
@@ -336,10 +336,7 @@ function CaseStudyView({
         <div className="wrap">
           {hasOutcome && (
             <>
-              <div className="row">
-                <h2 className="sec-name side" id="h-outc">Outcome</h2>
-                <div className="main"><Statement lead="The" pay="result" /></div>
-              </div>
+              <SecHead id="h-outc" name="Outcome" lead="The" pay="result" />
               {funnel && (
                 <div className="out4" role="list" aria-label={funnel.label}>
                   {funnel.items.map((f) => (

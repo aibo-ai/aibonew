@@ -1,5 +1,6 @@
 import SEO from "@/components/SEO";
 import { PrintPage, Crumb, BookButton, TextLink, SecHead, CtaSection, ArrowRight } from "@/components/print";
+import { HEADINGS } from '@/components/print/headings';
 import "@/components/print/company/about.css";
 
 const PAGE = "/about";
@@ -39,7 +40,7 @@ export default function AboutPage() {
         description="Founded by veterans from Flipkart, InMobi, Zomato, and Leena.ai. MyAibo combines deep marketing and AI engineering expertise under one roof."
         path="/about"
       />
-      <PrintPage className="pg-about">
+      <PrintPage className="pg-about" headings={HEADINGS.about}>
         {/* Hero: the vision inside a paper arch cut from a plum ink field */}
         <section className="hero" data-testid="about-vision-section" aria-labelledby="h-hero">
           <div className="wrap">

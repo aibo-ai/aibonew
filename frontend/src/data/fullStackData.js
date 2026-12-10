@@ -35,10 +35,10 @@ export const fullStackData = {
   },
   process: {
     label: 'How We Work',
-    headline: 'From discovery to deployment \u2014 and beyond.',
+    headline: 'From discovery to deployment: and beyond.',
     steps: [
-      { num: '01', title: 'Discovery & Scoping', timeframe: 'Weeks 1\u20132 (typical)', body: 'We spend time understanding your business, not just your brief. What\u2019s the bottleneck? What does success look like in 12 months? We map requirements, define scope, and set clear KPIs before anything is designed.', deliverable: 'Business Requirements Document' },
-      { num: '02', title: 'Blueprint & Architecture', timeframe: 'Weeks 2\u20133 (typical)', body: 'Architecture decisions, tech stack choices, integration points, all documented and agreed before a line of code is written. You review and approve the full technical blueprint.', deliverable: 'Technical Architecture Blueprint' },
+      { num: '01', title: 'Discovery & Scoping', timeframe: 'Weeks 1–2 (typical)', body: 'We spend time understanding your business, not just your brief. What\u2019s the bottleneck? What does success look like in 12 months? We map requirements, define scope, and set clear KPIs before anything is designed.', deliverable: 'Business Requirements Document' },
+      { num: '02', title: 'Blueprint & Architecture', timeframe: 'Weeks 2–3 (typical)', body: 'Architecture decisions, tech stack choices, integration points, all documented and agreed before a line of code is written. You review and approve the full technical blueprint.', deliverable: 'Technical Architecture Blueprint' },
       { num: '03', title: 'Build & Integrate', timeframe: 'Two-week sprints', body: 'Two-week sprints with working software at every checkpoint. AI integrated at the architecture layer, not bolted on after. You see progress, not promises.', deliverable: 'Working Software Builds' },
       { num: '04', title: 'QA & Security Audit', timeframe: 'Per build', body: 'Rigorous testing, load testing, security review, and smooth deployment. We hand over clean code with complete documentation ensuring zero-drama launches.', deliverable: 'Production Deployment + Documentation' },
       { num: '05', title: 'Scale & Support', timeframe: 'Ongoing', body: 'Post-launch monitoring, bug fixes, and ongoing feature development. Full IP transfer with your codebase, completely yours. We\u2019re in it for the long term if you need us.', deliverable: 'Ongoing Development & Support' },
@@ -46,15 +46,15 @@ export const fullStackData = {
   },
   deepDiveCards: [
     { title: 'AI-Native & Generative UI Development', slug: 'ai-native-generative-ui-development', body: 'Next.js applications where AI is architected in from the start, not bolted on as a feature.', stat: 'Streaming architecture makes AI features feel immediate, directly improving engagement and retention' },
-    { title: 'Enterprise RAG & Vector Database', slug: 'enterprise-rag-vector-database-architecture', body: 'Secure, accurate enterprise LLM access to your private knowledge base.', stat: 'Hybrid retrieval typically lifts accuracy 15\u201325% over pure vector search' },
+    { title: 'Enterprise RAG & Vector Database', slug: 'enterprise-rag-vector-database-architecture', body: 'Secure, accurate enterprise LLM access to your private knowledge base.', stat: 'Hybrid retrieval typically lifts accuracy 15–25% over pure vector search' },
     { title: 'AI Solutions Integrator (ASI)', slug: 'ai-solutions-integrator-operations', body: 'Connects LLM capability to the legacy systems and databases where your business data actually lives.', stat: 'Gets AI applications access to legacy data in weeks, not the years a full modernization would take' },
-    { title: 'Fractional AI Engineering & CTO', slug: 'fractional-ai-engineering-cto', body: 'Senior technical leadership for AI startups without the 12\u201318 month search and cost of a full-time exec hire.', stat: 'Typically serves companies at $500K\u2013$5M ARR' },
+    { title: 'Fractional AI Engineering & CTO', slug: 'fractional-ai-engineering-cto', body: 'Senior technical leadership for AI startups without the 12–18 month search and cost of a full-time exec hire.', stat: 'Typically serves companies at $500K–$5M ARR' },
   ],
   pillarFaq: [
-    { q: 'How is this different from a typical dev agency or freelancer?', a: 'Two things: AI is designed into the core architecture from day one rather than bolted on, and you get full IP transfer with clean, documented code your own team can maintain \u2014 not a black box that only we can extend.' },
-    { q: 'Do you build MVPs, or only full production systems?', a: 'We explicitly position against the "MVP that never reaches production" pattern \u2014 even early builds are production-grade, engineered so you don\u2019t need to rebuild in 18 months.' },
-    { q: 'How do the four deep-dive services below relate to this pillar?', a: 'Generative UI and RAG/vector database work are technology capabilities we build into products; ASI and Fractional CTO are engagement models \u2014 connecting AI to your existing systems, or providing ongoing technical leadership \u2014 that can run alongside or instead of a full product build.' },
-    { q: 'What happens after launch?', a: 'Post-launch monitoring, bug fixes, and ongoing feature development continue under the Scale & Support phase \u2014 we\u2019re in it for the long term if you need us, not just through handover.' },
+    { q: 'How is this different from a typical dev agency or freelancer?', a: 'Two things: AI is designed into the core architecture from day one rather than bolted on, and you get full IP transfer with clean, documented code your own team can maintain, not a black box that only we can extend.' },
+    { q: 'Do you build MVPs, or only full production systems?', a: 'We explicitly position against the "MVP that never reaches production" pattern: even early builds are production-grade, engineered so you don\u2019t need to rebuild in 18 months.' },
+    { q: 'How do the four deep-dive services below relate to this pillar?', a: 'Generative UI and RAG/vector database work are technology capabilities we build into products; ASI and Fractional CTO are engagement models: connecting AI to your existing systems, or providing ongoing technical leadership: that can run alongside or instead of a full product build.' },
+    { q: 'What happens after launch?', a: 'Post-launch monitoring, bug fixes, and ongoing feature development continue under the Scale & Support phase: we\u2019re in it for the long term if you need us, not just through handover.' },
   ],
   deliverables: {
     label: 'What We Build',
@@ -75,7 +75,7 @@ export const fullStackData = {
       { num: '8\u00d7', label: 'Inventory management speed improvement' },
       { num: '4 hrs', label: 'Design-to-publish cycle (was 3 days)' },
       { num: '+2', label: 'Additional licensees onboarded post-launch' },
-      { num: '2 wk', label: 'Sprint cadence \u2014 working software, always' },
+      { num: '2 wk', label: 'Sprint cadence: working software, always' },
     ],
     contextCards: [
       { title: 'Beyond the Spreadsheet', body: 'Your business has outgrown its current tools. Spreadsheets, legacy systems, and duct-tape integrations are creating bottlenecks that slow every team and cap every growth milestone.' },
@@ -102,7 +102,7 @@ export const fullStackData = {
   },
   finalCta: {
     headline: 'Ready to build something that lasts?',
-    body: "Start with a free technical discovery call. We\u2019ll assess your requirements, tell you what\u2019s realistic, what it\u2019ll take, and how we\u2019d approach it \u2014 no commitment required.",
+    body: "Start with a free technical discovery call. We\u2019ll assess your requirements, tell you what\u2019s realistic, what it\u2019ll take, and how we\u2019d approach it: no commitment required.",
     ctaSecondary: 'Book a Free Discovery Call',
   },
 };

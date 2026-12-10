@@ -7,7 +7,7 @@ export const seoData = {
   ctaSecondary: 'See How SEO Works',
   intro: {
     label: 'Our Approach',
-    headline: "Not your grandfather\u2019s SEO.",
+    headline: "Not your age old SEO.",
     body: [
       "Search Engine Optimisation has evolved far beyond meta tags and keyword density. Modern SEO is the discipline of building the technical and content infrastructure that signals authority to Google\u2019s algorithm, and increasingly, to the AI engines that are trained on the same signals.",
       "At MyAibo, we approach SEO as a foundational investment, not a short-term traffic play. We build the technical architecture that makes every other marketing channel work better: GEO citations draw from your domain authority. AEO snippets depend on your content structure. Content marketing needs the keyword framework to reach the right audience.",
@@ -47,11 +47,11 @@ export const seoData = {
   deepDiveCards: [
     { title: 'Programmatic SEO Engine', slug: 'programmatic-seo-engine', body: 'Scale to thousands of high-intent landing pages without manual content production.', stat: 'Grows indexed pages from hundreds to tens of thousands within 6–12 months' },
     { title: 'Topical Authority & Entity SEO', slug: 'topical-authority-entity-seo', body: 'Database-driven landing pages and entity architecture that build genuine category expertise, not just page count.', stat: 'Core-term rankings lift within 60–120 days after restructuring' },
-    { title: 'AI Agent Optimization', slug: 'ai-agent-optimization', body: 'Prepares your site for autonomous browsing bots — the buyer who never visits because their AI agent is visiting instead.', stat: '18–24 month first-mover window before this becomes table stakes' },
+    { title: 'AI Agent Optimization', slug: 'ai-agent-optimization', body: 'Prepares your site for autonomous browsing bots: the buyer who never visits because their AI agent is visiting instead.', stat: '18–24 month first-mover window before this becomes table stakes' },
   ],
   pillarFaq: [
-    { q: 'Why does SEO still matter if AI answers are taking over search?', a: "Because SEO is the infrastructure GEO and AEO are built on — the technical authority and content architecture AI engines are trained on and cite from. It's also still 53% of all website traffic globally." },
-    { q: 'How is your programmatic SEO different from typical "AI content farm" approaches?', a: 'Ours is a data operation — one template and hundreds of records instead of hundreds of individually written articles — built with the entity and topical-authority architecture that keeps thin programmatic pages from triggering Google’s quality filters.' },
+    { q: 'Why does SEO still matter if AI answers are taking over search?', a: "Because SEO is the infrastructure GEO and AEO are built on: the technical authority and content architecture AI engines are trained on and cite from. It's also still 53% of all website traffic globally." },
+    { q: 'How is your programmatic SEO different from typical "AI content farm" approaches?', a: 'Ours is a data operation: one template and hundreds of records instead of hundreds of individually written articles: built with the entity and topical-authority architecture that keeps thin programmatic pages from triggering Google’s quality filters.' },
     { q: 'What’s "AI Agent Optimization" and why does it belong under SEO?', a: 'It’s the newest layer: making your site legible to autonomous browsing agents (not just crawlers or LLMs), which is a structural/technical concern much like classic technical SEO.' },
   ],
   deliverables: {
@@ -78,7 +78,7 @@ export const seoData = {
     contextCards: [
       { title: 'Paid Stops. SEO Compounds.', body: 'Every rupee spent on paid search generates traffic only while the campaign runs. Every hour invested in SEO builds an asset that generates returns for months and years. The math always favours organic given time.' },
       { title: 'AI Engines Are Trained on SEO Signals', body: 'Domain authority, backlink equity, content depth, and structured data, the signals that move Google rankings are the same signals AI models use to evaluate source credibility for GEO citations. SEO authority feeds your GEO performance directly.' },
-      { title: 'Intent-Matched Traffic Converts', body: 'Organic search traffic arrives with intent already present. Users searched for something specific and found you. That intent alignment is why organic conversion rates consistently outperform display and social, often by 3\u20135\u00d7.' },
+      { title: 'Intent-Matched Traffic Converts', body: 'Organic search traffic arrives with intent already present. Users searched for something specific and found you. That intent alignment is why organic conversion rates consistently outperform display and social, often by 3–5\u00d7.' },
     ],
   },
   results: {
@@ -91,7 +91,7 @@ export const seoData = {
       { metric: 'Conversion rate from organic traffic', result: '+156%' },
     ],
     testimonial: {
-      quote: "MyAibo\u2019s SEO work gave us a content infrastructure we didn\u2019t have before. Within six months we were ranking for queries we\u2019d never targeted \u2014 and the traffic was actually converting because it was the right audience finding us organically.",
+      quote: "MyAibo\u2019s SEO work gave us a content infrastructure we didn\u2019t have before. Within six months we were ranking for queries we\u2019d never targeted, and the traffic was actually converting because it was the right audience finding us organically.",
       author: 'Founder, Trudiance Beauty Skincare & Makeup D2C',
       role: 'Skincare & Makeup D2C',
       initials: 'TB',

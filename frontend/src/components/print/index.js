@@ -1,6 +1,6 @@
 // Shared building blocks for "Print room" pages (styles in src/styles/print.css,
 // everything scoped under .pr). Page-specific layout lives with each page.
-import { useState } from "react";
+import { createContext, useContext, useState } from "react";
 import { Link } from "react-router-dom";
 import { BOOKING_URL } from "@/lib/constants";
 import { trackBookingClick } from "@/lib/analytics";
@@ -9,9 +9,21 @@ import "@/styles/print.css";
 
 export { ArrowRight, ArrowUpRight, ArrowUp, Statement, Stat } from "@/components/sections/home/parts";
 
-/** Page wrapper: <main class="pr">. Pass extra classes for page-specific CSS hooks. */
-export function PrintPage({ className = "", children }) {
-  return <main className={`pr ${className}`.trim()}>{children}</main>;
+const HeadingContext = createContext({});
+
+/** How a section heading on this page is laid out ("c", "l", "s" or "s-top"); see headings.js. */
+export function useHeading(id) {
+  return useContext(HeadingContext)[id] || "l";
+}
+
+/** Page wrapper: <main class="pr">. Pass extra classes for page-specific CSS hooks,
+ *  and the page's heading layouts (an entry of HEADINGS in headings.js). */
+export function PrintPage({ className = "", headings = {}, children }) {
+  return (
+    <HeadingContext.Provider value={headings}>
+      <main className={`pr ${className}`.trim()}>{children}</main>
+    </HeadingContext.Provider>
+  );
 }
 
 /** Breadcrumb trail. items: [{ label, to? }]; the last item is the current page. */
@@ -52,15 +64,17 @@ export function TextLink({ to, children, className = "link" }) {
   return <Link className={className} to={to}>{children} <ArrowRight /></Link>;
 }
 
-/** Standard section head: section name in the left rail, two-beat statement in the main column. */
-export function SecHead({ id, name, lead, pay, children, mainClass = "main" }) {
+/** Standard section head: a visually hidden section name and a two-beat statement,
+ *  centred, left or split with its supporting text, as the page's headings say. */
+export function SecHead({ id, name, lead, pay, children }) {
+  const layout = useHeading(id);
+  const split = layout.startsWith("s");
+  const cls = `hd hd-${split ? "s" : layout}${layout === "s-top" ? " hd-top" : ""}`;
   return (
-    <div className="row">
-      <h2 className="sec-name side" id={id}>{name}</h2>
-      <div className={mainClass}>
-        <Statement lead={lead} pay={pay} />
-        {children}
-      </div>
+    <div className={cls}>
+      <h2 className="sec-name" id={id}>{name}</h2>
+      <Statement lead={lead} pay={pay} />
+      {split ? children && <div className="hd-x">{children}</div> : children}
     </div>
   );
 }
@@ -68,11 +82,12 @@ export function SecHead({ id, name, lead, pay, children, mainClass = "main" }) {
 /** FAQ block: intro on the left, accordion on the right. First item starts open. */
 export function Faq({ items, intro = "Here's what founders and marketing leads ask us most.", page, id = "faq" }) {
   const [open, setOpen] = useState(0);
+  const centred = useHeading("faq") === "c";
   if (!items || items.length === 0) return null;
   return (
     <section className="sec paper-white" id={id} aria-labelledby={`h-${id}`}>
       <div className="wrap">
-        <div className="faq">
+        <div className={centred ? "faq faq-c" : "faq"}>
           <div className="faq-side">
             <h2 className="sec-name" id={`h-${id}`}>FAQ</h2>
             <Statement lead="Everything you need" pay="to know." />
@@ -106,8 +121,9 @@ export function Faq({ items, intro = "Here's what founders and marketing leads a
 
 /** Testimonial printed over a tint disc. */
 export function Quote({ text, name, role, initials }) {
+  const centred = useHeading("quote") === "c";
   return (
-    <figure className="quote">
+    <figure className={centred ? "quote qc" : "quote"}>
       <img className="quote-disc print" src="/home/quote-disc.webp" width="1000" height="1000" loading="lazy" alt="" />
       <blockquote><p>{text}</p></blockquote>
       <figcaption>

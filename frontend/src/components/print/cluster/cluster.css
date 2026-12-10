@@ -53,6 +53,8 @@
 .pr.pg-cluster .hv3 .hb-lead .lead{margin-top:0}
 .pr.pg-cluster .hv3 .hb-lead .actions{margin-top:var(--pr-s4)}
 .pr.pg-cluster .hv3 .hb-stat{grid-column:6/span 3;min-width:0}
+.pr.pg-cluster .hv3 .hb-fig .hb-lead{grid-column:1/span 6}
+.pr.pg-cluster .hv3 .dev .statbox{margin-top:var(--pr-s2);align-items:center;text-align:center}
 @media (max-width:900px){.pr.pg-cluster .hv3 .hb-head,.pr.pg-cluster .hv3 .hb-lead,.pr.pg-cluster .hv3 .hb-stat,.pr.pg-cluster .hv3 .dev{grid-column:1/-1;grid-row:auto} .pr.pg-cluster .hv3 .dev{width:min(320px,80%)}}
 
 /* ---------- hero 5: split head, full-width printed strip with a pinned sheet ---------- */

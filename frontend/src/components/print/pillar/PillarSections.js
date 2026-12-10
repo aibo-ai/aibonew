@@ -1,7 +1,7 @@
 // Sections of the "Print room" solutions pillar page. One template for all six
 // pillars; per-page differences come from pillarConfig.js and pillar.css.
 import { Link } from "react-router-dom";
-import { ArrowRight, ArrowUpRight, BookButton, Crumb, Quote, SecHead, TextLink } from "@/components/print";
+import { ArrowRight, ArrowUpRight, BookButton, Crumb, Quote, SecHead, TextLink, useHeading } from "@/components/print";
 import "./pillar.css";
 
 const pad = (i) => String(i + 1).padStart(2, "0");
@@ -201,7 +201,7 @@ export function PillarServices({ cfg, data, slug }) {
     <section className="sec" id="stack" aria-labelledby="h-stack">
       <div className="wrap">
         <SecHead id="h-stack" name="What we do" lead={`A complete ${cfg.short} stack,`} pay="run end-to-end." />
-        <div className="svcs">
+        <div className={`svcs${cards.length === 2 ? " sc sc2" : cards.length === 4 ? " sc sc4" : ""}`}>
           {cards.map((c, i) => (
             <article className="svc" key={c.slug}>
               <div className="svc-top">
@@ -258,7 +258,7 @@ export function PillarProcess({ data }) {
             </article>
           ))}
         </div>
-        <p className="then">&#10022; Then: review, optimise, and double down. &#10022;</p>
+        <p className={useHeading("h-process") === "c" ? "then tc" : "then"}>&#10022; Then: review, optimise, and double down. &#10022;</p>
       </div>
     </section>
   );
@@ -271,7 +271,7 @@ export function PillarOutcomes({ data }) {
     <section className="sec" id="outcomes" aria-labelledby="h-out">
       <div className="wrap">
         <SecHead id="h-out" name="Proven outcomes" lead="Results that" pay="compound." />
-        <div className="outcomes">
+        <div className={useHeading("h-out") === "c" ? "outcomes tc" : "outcomes"}>
           {metrics.map((m) => {
             const r = splitResult(m.result);
             return (

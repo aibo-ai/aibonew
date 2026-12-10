@@ -36,11 +36,23 @@ export default function HomeHero() {
       </section>
 
       <section className="clients" aria-labelledby="h-clients">
-        <div className="wrap row">
-          <h2 className="sec-name side" id="h-clients">Trusted by</h2>
-          <ul className="client-list">
-            {CLIENTS.map((c) => <li key={c}>{c}</li>)}
-          </ul>
+        <div className="wrap clients-head">
+          <h2 className="sec-name" id="h-clients">Trusted by</h2>
+          <label className="tick-toggle">
+            <input className="tick-in" type="checkbox" />
+            <svg className="ic ic-sm" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9" /></svg>
+            Pause ticker
+          </label>
+        </div>
+        <div className="ticker">
+          <div className="track">
+            <ul className="client-list">
+              {CLIENTS.map((c) => <li key={c}>{c}</li>)}
+            </ul>
+            <ul className="client-list" aria-hidden="true">
+              {CLIENTS.map((c) => <li key={c}>{c}</li>)}
+            </ul>
+          </div>
         </div>
       </section>
     </>

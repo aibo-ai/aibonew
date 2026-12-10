@@ -1,0 +1,66 @@
+/* Site footer ("Print room"): a midnight ink field. Ported from the design's shared footer.
+   Self-contained so it renders the same on print pages and older pages. */
+.site-foot {
+  --sf-white: #fff;
+  --sf-muted: #b3abcc;
+  --sf-line: rgba(255, 255, 255, 0.16);
+  --sf-serif: "Castoro", "Iowan Old Style", Georgia, serif;
+  --sf-sans: "Wix Madefor Text", "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sf-pad: clamp(16px, 4vw, 48px);
+  background-color: #0f0a1e;
+  background-image: url("../../assets/print/ink-midnight.webp");
+  background-size: 512px 512px;
+  color: var(--sf-white);
+  font-family: var(--sf-sans);
+  padding-block: 96px 32px;
+  -webkit-font-smoothing: antialiased;
+}
+.site-foot *, .site-foot *::before, .site-foot *::after { box-sizing: border-box; }
+.site-foot :where(h4, p, ul) { margin: 0; padding: 0; }
+.site-foot ul { list-style: none; }
+.site-foot .sf-wrap { max-width: calc(1200px + 2 * var(--sf-pad)); margin-inline: auto; padding-inline: var(--sf-pad); }
+.site-foot .sf-row { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 48px; }
+.site-foot .f-brand { grid-column: 1 / span 4; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.site-foot .f-brand a { display: inline-flex; align-items: center; min-height: 44px; align-self: flex-start; }
+.site-foot .f-brand img { display: block; height: 26px; width: auto; }
+.site-foot .f-brand p { font-size: 15px; line-height: 1.55; color: var(--sf-muted); max-width: 34ch; }
+.site-foot .sub { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.site-foot .sub label { font-size: 13px; color: var(--sf-muted); }
+.site-foot .sub-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.site-foot .sub input {
+  flex: 1 1 180px; min-width: 0; min-height: 44px; padding: 0 18px;
+  border: 1px solid var(--sf-line); border-radius: 999px; background: none; color: var(--sf-white);
+  font-family: var(--sf-sans); font-size: 15px;
+}
+.site-foot .sub input::placeholder { color: var(--sf-muted); }
+.site-foot .sub button {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 22px;
+  border: 0; border-radius: 999px; background: var(--purple, #7c3bed); color: var(--sf-white);
+  font-family: var(--sf-sans); font-size: 15px; font-weight: 500; line-height: 1; white-space: nowrap; cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.site-foot .sub button:hover { opacity: 0.86; }
+.site-foot .sub button:active { transform: scale(0.98); }
+.site-foot .f-col { grid-column: span 2; min-width: 0; }
+.site-foot .f-col:first-of-type { grid-column: 5 / span 2; }
+.site-foot .f-col h4 { font-size: 13px; font-weight: 500; color: var(--sf-muted); padding-bottom: 8px; }
+.site-foot .f-col a { display: inline-flex; align-items: center; min-height: 40px; min-width: 44px; font-size: 15px; color: var(--sf-white); text-decoration: none; }
+.site-foot .f-col a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.site-foot .offices { margin-top: 96px; }
+.site-foot .offices h4 { grid-column: 1 / span 4; font-size: 13px; font-weight: 500; color: var(--sf-muted); }
+.site-foot .office { font-size: 15px; line-height: 1.55; min-width: 0; }
+.site-foot .office:nth-of-type(1) { grid-column: 5 / span 3; }
+.site-foot .office:nth-of-type(2) { grid-column: 8 / span 2; }
+.site-foot .office:nth-of-type(3) { grid-column: 10 / span 3; }
+.site-foot .office b { display: block; font-family: var(--sf-serif); font-size: 19px; font-weight: 400; }
+.site-foot .office span { color: var(--sf-muted); }
+.site-foot .legal { margin-top: 96px; font-size: 13px; color: var(--sf-muted); }
+@media (max-width: 1024px) {
+  .site-foot .office:nth-of-type(1), .site-foot .office:nth-of-type(2), .site-foot .office:nth-of-type(3) { grid-column: span 4; }
+  .site-foot .offices h4 { grid-column: 1 / -1; }
+}
+@media (max-width: 900px) {
+  .site-foot .f-brand { grid-column: 1 / -1; }
+  .site-foot .f-col, .site-foot .f-col:first-of-type { grid-column: span 6; }
+  .site-foot .office:nth-of-type(1), .site-foot .office:nth-of-type(2), .site-foot .office:nth-of-type(3) { grid-column: 1 / -1; }
+}

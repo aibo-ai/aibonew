@@ -10,6 +10,7 @@ import { aiAutomationsData } from '@/data/aiAutomationsData';
 import { fullStackData } from '@/data/fullStackData';
 import SEO from '@/components/SEO';
 import { PrintPage, Faq, CtaSection } from '@/components/print';
+import { HEADINGS } from '@/components/print/headings';
 import { getClusterConfig } from '@/components/print/cluster/clusterConfig';
 import {
   ClusterHero, ClusterProblem, ClusterWork, ClusterFramework, ClusterExtra, ClusterRelated,
@@ -87,7 +88,7 @@ export default function ClusterPage() {
         {faqLd && <script type="application/ld+json">{JSON.stringify(faqLd)}</script>}
       </Helmet>
 
-      <PrintPage className="pg-cluster" key={page}>
+      <PrintPage className="pg-cluster" key={page} headings={HEADINGS[cluster]}>
         <ClusterHero data={data} cfg={cfg} pillar={pillar} pillarShort={pillarShort} page={page} />
         <ClusterProblem data={data} cfg={cfg} />
         <ClusterWork data={data} cfg={cfg} />

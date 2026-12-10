@@ -2,6 +2,7 @@ import { useEffect, useState, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '@/components/SEO';
 import { PrintPage, Crumb, SecHead, CtaSection, ArrowRight } from '@/components/print';
+import { HEADINGS } from '@/components/print/headings';
 import { metricLabel, splitMetrics, headlineOf } from '@/components/print/company/caseStudy';
 import { BACKEND_URL } from '@/lib/constants';
 import { STATIC_CASE_STUDIES } from '@/data/caseStudiesData';
@@ -92,7 +93,7 @@ export default function CaseStudiesPage() {
         description={buildDescription(caseStudies)}
         path="/case-studies"
       />
-      <PrintPage className="pg-cases">
+      <PrintPage className="pg-cases" headings={HEADINGS["case-studies"]}>
         {/* Hero */}
         <section className="hero-cs" aria-labelledby="h-hero">
           <div className="wrap">
