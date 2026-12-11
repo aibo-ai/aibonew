@@ -11,6 +11,7 @@ from typing import List, Optional
 import uuid
 from datetime import datetime, timezone
 from routes.admin_api import router as admin_router
+from routes.images import router as images_router
 from db.neon import init_tables, close_pool, get_connection
 
 
@@ -269,6 +270,7 @@ async def get_contact_submissions():
 # Include the router in the main app
 app.include_router(api_router)
 app.include_router(admin_router, prefix="/api")
+app.include_router(images_router, prefix="/api")
 
 app.add_middleware(
     CORSMiddleware,

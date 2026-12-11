@@ -1,15 +1,6 @@
 {
   "buildCommand": "cd frontend && echo 'Using build output committed by GitHub Actions' && npm install --legacy-peer-deps",
   "outputDirectory": "frontend/build",
-  "images": {
-    "sizes": [640, 960, 1280, 1600],
-    "qualities": [70],
-    "formats": ["image/webp"],
-    "minimumCacheTTL": 2678400,
-    "remotePatterns": [
-      { "protocol": "https", "hostname": "uymhyszw5ybjqagu.public.blob.vercel-storage.com", "pathname": "/blog-images/**" }
-    ]
-  },
   "redirects": [
     { "source": "/solutions/ai-ml", "destination": "/solutions/ai-automations", "permanent": true },
     { "source": "/solutions/ai-ml/:path*", "destination": "/solutions/ai-automations", "permanent": true },
