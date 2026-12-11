@@ -71,7 +71,7 @@ export default function AboutPage() {
             <Crumb items={[{ label: "Home", to: "/" }, { label: "About" }]} />
             <p className="kicker" style={{ marginTop: "var(--pr-s2)" }}>About MyAibo</p>
             <figure className="arch">
-              <img src="/print/company/about-arch.webp" width="1600" height="1000" alt="" />
+              <img src="/print/company/about-arch.webp" width="1600" height="1000" alt="Printed paper arch framing the MyAibo vision" />
               <div className="arch-in">
                 <h1 className="display" id="h-hero">Our Vision: To empower every client to grow without limits</h1>
                 <div className="actions">

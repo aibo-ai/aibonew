@@ -51,7 +51,7 @@ export default function HomeResults() {
           </div>
         </div>
         <figure className="quote">
-          <img className="quote-disc print" src="/home/quote-disc.webp" width="1000" height="1000" loading="lazy" alt="" />
+          <img className="quote-disc print" src="/home/quote-disc.webp" width="1000" height="1000" loading="lazy" alt="Printed ink disc behind the client quote" />
           <blockquote><p>“52% conversion increase in three months? That's not just growth.”</p></blockquote>
           <figcaption><b>Bala S</b>, CEO, vPersonalize</figcaption>
         </figure>

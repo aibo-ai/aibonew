@@ -40,7 +40,7 @@ export default function HomeInsights() {
         <div className="posts">
           {POSTS.map((p) => (
             <Link className="post" to={`/blog/${p.slug}`} key={p.slug}>
-              <div className="poster paper-lav"><img className="print" src={p.img} width="400" height="520" loading="lazy" alt="" /></div>
+              <div className="poster paper-lav"><img className="print" src={p.img} width="400" height="520" loading="lazy" alt={`Printed ink poster for the article: ${p.title}`} /></div>
               <div className="post-tag">{p.tag}</div>
               <h4>{p.title}</h4>
               <p>{p.excerpt}</p>

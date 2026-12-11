@@ -125,7 +125,7 @@ export function Quote({ text, name, role, initials }) {
   const centred = useHeading("quote") === "c";
   return (
     <figure className={centred ? "quote qc" : "quote"}>
-      <img className="quote-disc print" src="/home/quote-disc.webp" width="1000" height="1000" loading="lazy" alt="" />
+      <img className="quote-disc print" src="/home/quote-disc.webp" width="1000" height="1000" loading="lazy" alt="Printed ink disc behind the client quote" />
       <blockquote><p>{text}</p></blockquote>
       <figcaption>
         {initials && <span className="mono" aria-hidden="true">{initials}</span>}

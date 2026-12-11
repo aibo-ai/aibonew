@@ -42,7 +42,7 @@ export default function HomeMarketing() {
       </div>
 
       <div className="surf">
-        <img className="surf-wave print" src="/home/wave.webp" width="1600" height="733" loading="lazy" alt="" />
+        <img className="surf-wave print" src="/home/wave.webp" width="1600" height="733" loading="lazy" alt="Printed ink wave across the marketing section" />
         <div className="wrap surf-in">
           <figure className="answer">
             <div className="answer-top"><span>chatgpt.com</span><span className="chip">Live</span></div>
@@ -73,7 +73,7 @@ export default function HomeMarketing() {
         <div className="svc-grid">
           {SERVICES.map((s) => (
             <article className="svc" key={s.n}>
-              <img className="specimen print" src={s.img} width="400" height="520" loading="lazy" alt="" />
+              <img className="specimen print" src={s.img} width="400" height="520" loading="lazy" alt={`Printed ink illustration for ${s.label}`} />
               <div className="svc-top">
                 <span>{s.n}</span>
                 <Link className="icon-link" to={s.to}><span className="sr-only">{s.label}</span><ArrowUpRight /></Link>

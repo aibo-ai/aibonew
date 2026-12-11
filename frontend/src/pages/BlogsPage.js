@@ -31,7 +31,7 @@ function Poster({ blog, index }) {
     <Link className={`poster ${treatment}`} to={blogPath(blog)}>
       <div className="pic">
         <span className="pin" aria-hidden="true" />
-        <img className={print ? 'print' : undefined} src={`/home/${shape}.webp`} width="400" height="520" loading="lazy" alt="" />
+        <img className={print ? 'print' : undefined} src={`/home/${shape}.webp`} width="400" height="520" loading="lazy" alt={`Printed ink poster for the article: ${blog.title}`} />
       </div>
       {label && <p className="n">{label}</p>}
       <h3>{blog.title}</h3>

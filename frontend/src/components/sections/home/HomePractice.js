@@ -40,7 +40,7 @@ export default function HomePractice() {
             <div className="duo">
               {PRACTICES.map((p) => (
                 <article className="practice" key={p.title}>
-                  <img className="specimen print" src={p.img} width="400" height="520" loading="lazy" alt="" />
+                  <img className="specimen print" src={p.img} width="400" height="520" loading="lazy" alt={`Printed ink illustration for ${p.label.toLowerCase()}`} />
                   <h4 className="title">{p.title}</h4>
                   <p>{p.body}</p>
                   <ul className="tags" aria-label={p.label}>

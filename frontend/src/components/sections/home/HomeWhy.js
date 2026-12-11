@@ -22,7 +22,7 @@ export default function HomeWhy() {
         <div className="why-grid">
           {REASONS.map(([title, body], i) => (
             <article className="why-item" key={title}>
-              <img className="print" src={`/home/why-${i + 1}.webp`} width="360" height="360" loading="lazy" alt="" />
+              <img className="print" src={`/home/why-${i + 1}.webp`} width="360" height="360" loading="lazy" alt={`Printed ink mark for: ${title}`} />
               <p className="why-n">{String(i + 1).padStart(2, "0")}</p>
               <h4>{title}</h4>
               <p>{body}</p>

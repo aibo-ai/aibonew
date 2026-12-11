@@ -34,7 +34,7 @@ export default function HomeTechnology() {
             </p>
           </div>
           <div className="tech-sun">
-            <img src="/home/sun.webp" width="1000" height="1000" loading="lazy" alt="" />
+            <img src="/home/sun.webp" width="1000" height="1000" loading="lazy" alt="Printed ink sun rising over the technology section" />
             <p className="stat-n">4–8 wks</p>
             <p className="stat-c">to production-ready MVP</p>
           </div>
@@ -47,7 +47,7 @@ export default function HomeTechnology() {
         <div className="tech-list">
           {ROWS.map((r) => (
             <article className="tech-row" key={r.to}>
-              <img className="specimen" src={r.img} width="400" height="520" loading="lazy" alt="" />
+              <img className="specimen" src={r.img} width="400" height="520" loading="lazy" alt={`Printed ink illustration for ${r.name}`} />
               <div className="tech-t">
                 <h4><Link to={r.to}>{r.name}</Link></h4>
                 <p>{r.tagline}</p>

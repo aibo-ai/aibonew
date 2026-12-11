@@ -18,7 +18,7 @@ const SERVICES = [
 const EMPTY_FORM = { name: '', email: '', company: '', service_interest: '', message: '' };
 
 function Stamp() {
-  return <img className="stamp" src="/print/company/contact-stamp.webp" width="300" height="360" loading="lazy" alt="" />;
+  return <img className="stamp" src="/print/company/contact-stamp.webp" width="300" height="360" loading="lazy" alt="MyAibo printed postage stamp" />;
 }
 
 export default function ContactForm() {

@@ -146,7 +146,7 @@ export function ClusterProblem({ data, cfg }) {
   const stmt = <h3 className="statement">{titled ? data.problemTitle : why}</h3>;
   const q = !titled && <h4>{dd.question}</h4>;
   const spot = cfg.spotImg && (
-    <img className="spot" src={cfg.spotImg.src} width={cfg.spotImg.w} height={cfg.spotImg.h} loading="lazy" alt="" />
+    <img className="spot" src={cfg.spotImg.src} width={cfg.spotImg.w} height={cfg.spotImg.h} loading="lazy" alt={`Printed ink illustration for ${data.subLabel}`} />
   );
   // Problem 4 and 6 promote the question to the statement and print "Why it breaks." small above it.
   const bigStmt = <h3 className="statement">{titled ? data.problemTitle : dd.question}</h3>;
