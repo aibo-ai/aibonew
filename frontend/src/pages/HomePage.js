@@ -7,7 +7,18 @@ import HomeResults from "@/components/sections/home/HomeResults";
 import HomeInsights from "@/components/sections/home/HomeInsights";
 import HomeCta from "@/components/sections/home/HomeCta";
 import "@/components/sections/home/home.css";
+import { Helmet } from "react-helmet";
 import SEO from "@/components/SEO";
+
+const WEBSITE_LD = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://www.myaibo.in/#website",
+  name: "MyAibo",
+  url: "https://www.myaibo.in/",
+  inLanguage: "en-IN",
+  publisher: { "@id": "https://www.myaibo.in/#organization" },
+};
 
 export default function HomePage() {
   return (
@@ -25,6 +36,9 @@ export default function HomePage() {
           'answer engine optimization',
         ]}
       />
+      <Helmet>
+        <script type="application/ld+json">{JSON.stringify(WEBSITE_LD)}</script>
+      </Helmet>
       <main className="ph">
         <HomeHero />
         <HomePractice />

@@ -10,7 +10,7 @@ export default function ContactPage() {
     <>
       <SEO
         title="Contact MyAibo — Book a Free Strategy Session"
-        description="Ready to grow? Book a free 30-minute strategy session. No commitment — just clarity on your highest-impact marketing or technology move."
+        description="Book a free 30-minute strategy session with MyAibo. No commitment, just a clear view of your highest-impact marketing or technology move. Pick a time today."
         path="/contact"
       />
       <PrintPage className="pg-contact" headings={HEADINGS.contact}>

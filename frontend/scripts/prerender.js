@@ -79,7 +79,11 @@ async function getBlogRoutes() {
     // Same normalization as src/lib/slug.js and the backend, so legacy slugs
     // with stray spaces still get a clean, reachable route.
     const slugify = (v) => String(v || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-    return slugs.map((b) => `/blog/${slugify(b.slug) || b.id}`);
+    // Posts renamed for SEO keep their old slug in the CMS until the row is
+    // updated; list them under the new slug (the old one 301s in vercel.json).
+    const renames = require(path.join(ROOT, "src/data/blogSlugRenames.json"));
+    const canonical = (v) => renames[slugify(v)] || slugify(v);
+    return slugs.map((b) => `/blog/${canonical(b.slug) || b.id}`);
   } catch (err) {
     // Don't fail the whole build if the CMS is briefly unreachable —
     // just skip dynamic routes and prerender everything else.
@@ -174,6 +178,18 @@ async function prerenderRoute(browser, route, outFile) {
     });
     // Let Helmet finish its post-render title/meta update.
     await page.waitForSelector("title", { state: "attached" });
+
+    // Snippet length check (SEO PRD, R6): Google usually shows about 60
+    // characters of a title and 160 of a description. Warn, don't fail.
+    if (!outFile) {
+      const { title, description } = await page.evaluate(() => {
+        const metas = [...document.querySelectorAll('meta[name="description"]')];
+        return { title: document.title, description: (metas.pop() || {}).content || "" };
+      });
+      if (title.length > 60) console.warn(`[prerender] WARN title ${title.length} chars (>60) on ${route}`);
+      if (description.length > 160) console.warn(`[prerender] WARN description ${description.length} chars (>160) on ${route}`);
+      if (description.length < 140) console.warn(`[prerender] WARN description ${description.length} chars (<140) on ${route}`);
+    }
     let html = await page.content();
 
     // Helmet appends page-specific description / Open Graph / Twitter tags

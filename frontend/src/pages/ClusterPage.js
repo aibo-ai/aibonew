@@ -9,7 +9,7 @@ import { contentMarketingData } from '@/data/contentMarketingData';
 import { aiAutomationsData } from '@/data/aiAutomationsData';
 import { fullStackData } from '@/data/fullStackData';
 import SEO from '@/components/SEO';
-import { PrintPage, Faq, CtaSection } from '@/components/print';
+import { PrintPage, Faq, CtaSection, ProofLinks } from '@/components/print';
 import { HEADINGS } from '@/components/print/headings';
 import { getClusterConfig } from '@/components/print/cluster/clusterConfig';
 import {
@@ -95,6 +95,7 @@ export default function ClusterPage() {
         <ClusterFramework data={data} cfg={cfg} />
         <ClusterExtra extra={data.extraSection} cfg={cfg} />
         <ClusterRelated items={related} cfg={cfg} />
+        <ProofLinks page={page} />
         <Faq items={data.faq} intro="The questions buyers ask us most about this service." page={page} />
         <CtaSection page={page} />
       </PrintPage>

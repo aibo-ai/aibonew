@@ -500,7 +500,7 @@ export function ClusterRelated({ items, cfg }) {
           <article className="rel" key={r.key}>
             <div className="rtop">
               <p className="n">{r.kind}</p>
-              <Link className="icon-link" to={r.to} aria-label={`Read more: ${r.label}`}><ArrowUpRight /></Link>
+              <Link className="icon-link" to={r.to}><span className="sr-only">Read more: {r.label}</span><ArrowUpRight /></Link>
             </div>
             <h4>{r.label}</h4>
             <div className="rb"><p>{r.note}</p></div>

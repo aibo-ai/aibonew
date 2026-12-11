@@ -324,3 +324,12 @@ main.ph {
   .ph .tick-toggle { position: static; }
   .ph .clients-head { justify-content: space-between; }
 }
+
+/* results: direct links to each case study (SEO PRD, R4) */
+.ph .case-links { margin-top: var(--s4); display: grid; gap: var(--s1); }
+.ph .case-links li { min-height: 44px; display: flex; align-items: center; }
+.ph .case-links .link { display: inline; min-height: 0; font-size: 16px; line-height: 1.45; }
+.ph .case-links .link .ic { display: inline-block; vertical-align: -2px; margin-left: 6px; }
+@media (min-width: 901px) {
+  .ph #case-studies .case-links li { justify-content: center; }
+}

@@ -36,4 +36,8 @@
 .pr.pg-blog .article .prose{max-width:760px;margin-inline:auto;font-size:17.5px;line-height:1.8;color:var(--text-primary)}
 .pr.pg-blog .post-foot{max-width:760px;margin:var(--pr-s6) auto 0;padding-top:var(--pr-s3);border-top:1px solid var(--pr-line);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--pr-s2)}
 .pr.pg-blog .post-foot .by{font-size:14px;color:var(--pr-ink-muted)}
+.pr.pg-blog .post-related{max-width:760px;margin:var(--pr-s5) auto 0;padding:var(--pr-s4);border-radius:var(--pr-r-sm);background-color:var(--pr-lavender,#f3f1fb);background-image:url("../../../assets/print/paper.webp");background-size:256px 256px}
+.pr.pg-blog .post-related .kicker{margin:0}
+.pr.pg-blog .post-related ul{margin-top:var(--pr-s2);display:grid;gap:var(--pr-s1)}
+.pr.pg-blog .post-related .link{font-size:18px}
 @media (max-width:600px){.pr.pg-blog .hero-p .display{max-width:none}}

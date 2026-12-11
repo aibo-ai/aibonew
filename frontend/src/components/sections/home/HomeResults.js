@@ -1,8 +1,11 @@
-import { Stat, Statement } from "./parts";
+import { Link } from "react-router-dom";
+import { ArrowRight, Stat, Statement } from "./parts";
+import { CASE_LINKS } from "@/data/internalLinks";
 
 const COLUMNS = [
   {
     title: "Marketing results",
+    cases: ["tms-software-seo-domain-authority", "payroll-technology-eor-community-strategy"],
     kpis: [
       ["+180%", "AI citation rate (GEO, 6 months)"],
       ["156%", "website conversion rate increase"],
@@ -12,6 +15,7 @@ const COLUMNS = [
   },
   {
     title: "Technical results",
+    cases: ["consumer-healthcare-gamified-wound-care-app", "fmcg-nlp-social-listening-sentiment"],
     kpis: [
       ["80%", "data workflows automated"],
       ["5×", "efficiency gains from automation"],
@@ -36,6 +40,11 @@ export default function HomeResults() {
                   <div className="kpis">
                     {col.kpis.map(([n, c]) => <Stat key={c} n={n} c={c} />)}
                   </div>
+                  <ul className="case-links">
+                    {col.cases.map((id) => (
+                      <li key={id}><Link className="link" to={`/case-study/${id}`}>{CASE_LINKS[id].text} <ArrowRight /></Link></li>
+                    ))}
+                  </ul>
                 </div>
               ))}
             </div>

@@ -1,0 +1,48 @@
+import SLUG_RENAMES from '@/data/blogSlugRenames.json';
+
+// Old internal paths that now redirect. Rewriting them here means crawlers see
+// the final URL instead of following a 3XX hop (SEO PRD, R3 and R7).
+const PATH_REWRITES = [
+  [/^\/solutions\/ai-ml(\/.*)?$/, '/solutions/ai-automations'],
+  [/^\/#case-studies$/, '/case-studies'],
+];
+
+function internalPath(href) {
+  // "myaibo.in/blog/x" (no protocol), "www.myaibo.in/x", "//myaibo.in/x" and
+  // "https://www.myaibo.in/x" all point at this site. Browsers resolve the
+  // protocol-less forms as relative paths (/blog/myaibo.in/blog/x), which is
+  // the malformed-link bug from the audit (R1).
+  const m = href.match(/^(?:https?:)?(?:\/\/)?(?:www\.)?myaibo\.in(\/[^\s]*)?$/i);
+  if (!m) return null;
+  return m[1] || '/';
+}
+
+function fixHref(href) {
+  let out = href.trim();
+  const local = internalPath(out);
+  if (local !== null) out = local;
+  if (!out.startsWith('/')) return out;
+  for (const [re, to] of PATH_REWRITES) {
+    if (re.test(out)) return to;
+  }
+  const blog = out.match(/^\/blog\/([^/?#]+)(.*)$/);
+  if (blog && SLUG_RENAMES[blog[1]]) return `/blog/${SLUG_RENAMES[blog[1]]}${blog[2]}`;
+  return out;
+}
+
+// A link whose content is only whitespace or empty tags has no anchor text
+// (R10). Drop the <a> wrapper and keep whatever was inside it.
+function unwrapEmptyLinks(html) {
+  return html.replace(/<a\b[^>]*>([\s\S]*?)<\/a>/gi, (all, inner) => {
+    const text = inner.replace(/<[^>]*>/g, '').replace(/&nbsp;|\s/g, '');
+    const hasImage = /<img\b/i.test(inner);
+    return text || hasImage ? all : inner;
+  });
+}
+
+/** Normalises internal links inside CMS-authored post HTML. */
+export default function cleanPostHtml(html) {
+  if (!html) return html;
+  const fixed = html.replace(/href=(["'])(.*?)\1/gi, (all, q, href) => `href=${q}${fixHref(href)}${q}`);
+  return unwrapEmptyLinks(fixed);
+}

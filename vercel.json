@@ -8,6 +8,8 @@
     { "source": "/solutions/geo/wikipedia", "destination": "/solutions/geo/wikipedia-page-creation", "permanent": true },
     { "source": "/solutions/white-label/:path*", "destination": "/solutions/full-stack", "permanent": true },
     { "source": "/solutions/seo/community-ugc-search-amplification", "destination": "/solutions/geo/quora-content-seeding", "permanent": true },
+    { "source": "/blog/aq-pages-dead-structured-answers", "destination": "/blog/faq-pages-dead-structured-answers", "permanent": true },
+    { "source": "/blog/five-ai-engines-same-question-meta-title", "destination": "/blog/five-ai-engines-same-question", "permanent": true },
     { "source": "/blog/:junk/blog/:slug", "destination": "/blog/:slug", "permanent": true },
     { "source": "/blog", "destination": "/blogs", "permanent": true },
     { "source": "/case-study", "destination": "/case-studies", "permanent": true }

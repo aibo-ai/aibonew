@@ -8,23 +8,12 @@ import { BACKEND_URL } from '@/lib/constants';
 import { STATIC_CASE_STUDIES } from '@/data/caseStudiesData';
 import '@/components/print/company/cases.css';
 
-const FALLBACK_DESCRIPTION =
-  'Real client outcomes across marketing and technology — GEO, AEO, SEO, content, automation, and full-stack development. See the full results.';
+const INDEX_DESCRIPTION =
+  'Real client results from MyAibo: domain authority doubled for a TMS platform, +391% organic search and 500K+ daily mentions tracked. Read each case study.';
 
 // Built from whatever is actually published, so this can't drift out of
 // sync with the page's real content the way a hand-written description can
 // once case studies are added or removed.
-function buildDescription(caseStudies) {
-  const highlights = caseStudies
-    .flatMap((cs) => Object.entries(cs.metrics || {}))
-    .filter(([key, val]) => /%|x$/i.test(String(val)) && key !== 'timeframe')
-    .map(([key, val]) => `${val} ${key.replace(/_/g, ' ')}`)
-    .slice(0, 3);
-
-  if (highlights.length === 0) return FALLBACK_DESCRIPTION;
-  return `Real client outcomes across marketing and technology — ${highlights.join(', ')}. See the full results.`;
-}
-
 function CaseStudyCard({ study }) {
   const { stats, timeframe } = splitMetrics(study.metrics);
   const to = `/case-study/${study.id}`;
@@ -90,7 +79,7 @@ export default function CaseStudiesPage() {
     <>
       <SEO
         title="Client Case Studies & Results | MyAibo"
-        description={buildDescription(caseStudies)}
+        description={INDEX_DESCRIPTION}
         path="/case-studies"
       />
       <PrintPage className="pg-cases" headings={HEADINGS["case-studies"]}>

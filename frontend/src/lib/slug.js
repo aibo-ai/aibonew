@@ -1,3 +1,5 @@
+import SLUG_RENAMES from '@/data/blogSlugRenames.json';
+
 /**
  * URL-safe slug: lowercase, alphanumerics joined by single hyphens.
  * Mirrors slugify() in backend/routes/admin_api.py so a post's link, its
@@ -11,4 +13,14 @@ export function slugify(value) {
     .replace(/^-+|-+$/g, '');
 }
 
-export const blogPath = (blog) => `/blog/${slugify(blog.slug) || blog.id}`;
+/**
+ * The public slug for a post. A few posts were renamed for SEO (see
+ * blogSlugRenames.json, matched by a 301 in vercel.json); this maps the old
+ * stored slug to the new one, whether or not the CMS row has been updated yet.
+ */
+export function canonicalSlug(value) {
+  const s = slugify(value);
+  return SLUG_RENAMES[s] || s;
+}
+
+export const blogPath = (blog) => `/blog/${canonicalSlug(blog.slug) || blog.id}`;

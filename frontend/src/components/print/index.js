@@ -2,6 +2,7 @@
 // everything scoped under .pr). Page-specific layout lives with each page.
 import { createContext, useContext, useState } from "react";
 import { Link } from "react-router-dom";
+import { CASE_LINKS, PAGE_PROOF } from "@/data/internalLinks";
 import { BOOKING_URL } from "@/lib/constants";
 import { trackBookingClick } from "@/lib/analytics";
 import { ArrowRight, Statement } from "@/components/sections/home/parts";
@@ -153,6 +154,39 @@ export function CtaSection({ page }) {
           loading="lazy"
           alt="A seedling with two leaves and an amber bud, printed over a pale purple sun."
         />
+      </div>
+    </section>
+  );
+}
+
+/** "Results" block on service pages: links to the matching case studies and
+ *  any further reading, so proof pages get links from where buyers arrive. */
+export function ProofLinks({ page }) {
+  const proof = PAGE_PROOF[page];
+  if (!proof) return null;
+  const cases = (proof.cases || []).filter((id) => CASE_LINKS[id]);
+  const reading = proof.reading || [];
+  if (!cases.length && !reading.length) return null;
+  return (
+    <section className="sec proof-sec" aria-labelledby="h-proof">
+      <div className="wrap">
+        <SecHead id="h-proof" name="Results" lead={cases.length ? "See it" : "Keep"} pay={cases.length ? "in practice." : "reading."} />
+        <div className="proof">
+          {cases.map((id) => (
+            <article className="card proof-card" key={id}>
+              <p className="n">Case study · {CASE_LINKS[id].kicker}</p>
+              <h4><Link to={`/case-study/${id}`}>{CASE_LINKS[id].text}</Link></h4>
+              <TextLink to={`/case-study/${id}`}>Read the case study</TextLink>
+            </article>
+          ))}
+          {reading.map((r) => (
+            <article className="card proof-card" key={r.to}>
+              <p className="n">{r.to.startsWith("/blog/") ? "From the blog" : "Related service"}</p>
+              <h4><Link to={r.to}>{r.text}</Link></h4>
+              <TextLink to={r.to}>{r.to.startsWith("/blog/") ? "Read the article" : "See the service"}</TextLink>
+            </article>
+          ))}
+        </div>
       </div>
     </section>
   );

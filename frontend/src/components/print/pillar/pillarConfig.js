@@ -72,7 +72,7 @@ export const PILLARS = {
     short: "SEO",
     hero: { cls: "hero-big" },
     why: "strata",
-    whyImg: { src: "/print/pillars/seo-strata.webp", w: 1600, h: 760, alt: "Layers of printed ink rising from left to right." },
+    whyImg: { src: "/print/pillars/seo-strata.webp", w: 1400, h: 665, alt: "Layers of printed ink rising from left to right." },
   },
   "content-marketing": {
     short: "Content Marketing",

@@ -1,7 +1,7 @@
 import { Helmet } from 'react-helmet';
 
 const SITE_URL = 'https://www.myaibo.in';
-const DEFAULT_IMAGE = `${SITE_URL}/og-default.png`;
+const DEFAULT_IMAGE = `${SITE_URL}/og-default.jpg`;
 
 /**
  * @param {string} title - Page <title> and og:title/twitter:title

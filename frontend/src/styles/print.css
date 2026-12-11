@@ -212,3 +212,10 @@
 .pr .paper-white .card,.pr .paper-white .box,.pr .paper-white .sheet,.pr .paper-white .fphase,.pr .paper-white .poster .pic,.pr .paper-white .tag,.pr .rel .icon-link{background-image:linear-gradient(rgba(255,255,255,.7),rgba(255,255,255,.7)),url("../assets/print/paper.webp");background-size:auto,256px 256px}
 @media (max-width:1024px){.pr .svcs.sc4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:900px){.pr .svcs.sc2,.pr .svcs.sc4{grid-template-columns:minmax(0,1fr)} .pr .hd-s{display:block} .pr .hd-s .hd-x>:first-child{margin-top:var(--pr-s3)} .pr .quote.qc blockquote,.pr .quote.qc figcaption{grid-column:1/-1;padding-left:0}}
+/* Results block on service pages (SEO PRD, R4): case-study and further-reading cards */
+.pr .proof{margin-top:var(--pr-s6);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:var(--pr-gutter);max-width:1080px}
+.pr .proof-card{display:flex;flex-direction:column;gap:var(--pr-s2);min-width:0}
+.pr .proof-card .n{font-size:13px}
+.pr .proof-card h4{font-family:var(--pr-serif);font-weight:400;font-size:clamp(22px,2.2vw,28px);line-height:1.2;overflow-wrap:break-word}
+.pr .proof-card h4 a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.pr .proof-card .link{margin-top:auto}

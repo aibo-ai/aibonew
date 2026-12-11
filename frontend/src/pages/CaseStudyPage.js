@@ -55,7 +55,7 @@ function StaticCaseStudy({ study }) {
       headline: heading,
       description: study.description,
       url: `${SITE_URL}${path}`,
-      image: `${SITE_URL}/og-default.png`,
+      image: `${SITE_URL}/og-default.jpg`,
       datePublished: study.datePublished,
       author: { '@type': 'Organization', name: 'MyAibo', url: SITE_URL },
       publisher: {
@@ -81,7 +81,7 @@ function StaticCaseStudy({ study }) {
 
   return (
     <>
-      <SEO title={`${heading} | MyAibo Case Study`} description={study.description} path={path} />
+      <SEO title={study.seoTitle || `${heading} | MyAibo`} description={study.metaDescription || study.description} path={path} />
       <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
       <CaseStudyView
         path={path}
@@ -167,7 +167,7 @@ function CmsCaseStudy({ id }) {
     '@type': 'Article',
     headline: study.title,
     description: study.excerpt || '',
-    image: study.featured_image || `${SITE_URL}/og-default.png`,
+    image: study.featured_image || `${SITE_URL}/og-default.jpg`,
     datePublished: study.created_at,
     dateModified: study.updated_at || study.created_at,
     author: { '@type': 'Organization', name: 'MyAibo' },
@@ -178,6 +178,15 @@ function CmsCaseStudy({ id }) {
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE_URL}/case-study/${id}` },
   };
+  const breadcrumbData = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Case Studies', item: `${SITE_URL}/case-studies` },
+      { '@type': 'ListItem', position: 3, name: study.title, item: `${SITE_URL}/case-study/${id}` },
+    ],
+  };
 
   const { stats, timeframe } = splitMetrics(study.metrics);
   const solution = splitSolution(study.solution);
@@ -187,12 +196,12 @@ function CmsCaseStudy({ id }) {
   return (
     <>
       <SEO
-        title={`${study.title} | MyAibo Case Study`}
+        title={`${study.title} | MyAibo`}
         description={study.excerpt || ''}
         path={path}
         image={study.featured_image}
       />
-      <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
+      <script type="application/ld+json">{JSON.stringify([structuredData, breadcrumbData])}</script>
       <CaseStudyView
         path={path}
         crumb={study.industry || study.client || study.title}

@@ -206,7 +206,7 @@ export function PillarServices({ cfg, data, slug }) {
             <article className="svc" key={c.slug}>
               <div className="svc-top">
                 <span className="n">{pad(i)} / Service</span>
-                <Link className="icon-link" to={`/solutions/${slug}/${c.slug}`} aria-label={c.title}><ArrowUpRight /></Link>
+                <Link className="icon-link" to={`/solutions/${slug}/${c.slug}`}><span className="sr-only">{c.title}</span><ArrowUpRight /></Link>
               </div>
               <h4>{c.title}</h4>
               <p>{c.body}</p>

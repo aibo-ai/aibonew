@@ -87,7 +87,7 @@ export const clusterPages = [
     targetKeywords: ['LLM optimization services', 'LLMO agency', 'brand entity optimization for AI'],
     meta: {
       title: 'LLM Optimization Company (LLMO) | MyAibo GEO Services',
-      description: 'MyAibo builds LLM optimization systems: entity disambiguation, co-citation architecture, and continuous output auditing: so your brand is the answer ChatGPT, Perplexity, and Gemini cite.',
+      description: 'LLM optimization from MyAibo: entity disambiguation, co-citation architecture and output auditing, so ChatGPT, Perplexity and Gemini cite your brand.',
     },
   },
   {
@@ -167,7 +167,7 @@ export const clusterPages = [
     targetKeywords: ['Perplexity SEO agency', 'ChatGPT citation optimization', 'Google AI Overview optimization', 'Claude citation optimization'],
     meta: {
       title: 'Perplexity, Gemini & ChatGPT Optimization | MyAibo GEO',
-      description: 'Get cited on Perplexity, ChatGPT Search, Google AI Overviews, and Claude. MyAibo engineers platform-specific AI citation strategies matched to each retrieval architecture.',
+      description: 'Get cited on Perplexity, ChatGPT Search, Google AI Overviews and Claude. MyAibo builds citation strategies matched to how each platform retrieves sources.',
     },
   },
   {
@@ -319,7 +319,7 @@ export const clusterPages = [
     targetKeywords: ['Reddit community seeding', 'Reddit marketing for AI search', 'Reddit GEO agency', 'Reddit AI citations'],
     meta: {
       title: 'Reddit Community Seeding for AI Search | MyAibo GEO',
-      description: 'LLM tools pull at least 15% of their citations from Reddit, often far more. MyAibo runs compliant, citation-shaped Reddit participation so your company is part of the answers AI search gives.',
+      description: 'LLMs pull at least 15% of their citations from Reddit. MyAibo runs compliant, citation-shaped Reddit participation so your brand shows up in AI answers.',
     },
   },
   {
@@ -402,7 +402,7 @@ export const clusterPages = [
     targetKeywords: ['Quora marketing agency', 'Quora content seeding', 'G2 review management', 'Quora SEO strategy'],
     meta: {
       title: 'Quora & Review-Platform Content Seeding | MyAibo GEO',
-      description: 'MyAibo seeds compliant Quora answers and G2/review-platform presence for the comparison queries your buyers are researching, plus share-of-voice tracking against named competitors.',
+      description: 'MyAibo seeds compliant Quora answers and review-platform presence for the comparison queries your buyers research, with share-of-voice tracking included.',
     },
   },
   {
@@ -489,7 +489,7 @@ export const clusterPages = [
     targetKeywords: ['Wikipedia page creation service', 'Wikipedia notability consultant', 'corporate Wikipedia article writing', 'Wikipedia SEO for AI citation'],
     meta: {
       title: 'Wikipedia Page Creation & Management | MyAibo GEO',
-      description: 'MyAibo builds compliant, disclosed Wikipedia articles: notability audits, neutral citation-backed drafting, and ongoing vandalism monitoring: for the source AI systems already trust.',
+      description: 'MyAibo builds compliant, disclosed Wikipedia articles: notability audits, neutral cited drafting and vandalism monitoring, for a source AI already trusts.',
     },
   },
 
@@ -710,7 +710,7 @@ export const clusterPages = [
     targetKeywords: ['programmatic SEO setup for SaaS', 'scale landing pages with database tracking', 'programmatic keyword patterns'],
     meta: {
       title: 'Programmatic SEO Engine Development | MyAibo SEO',
-      description: 'MyAibo builds production-grade programmatic SEO engines: data modeling, template engineering, and indexation pipelines that scale to tens of thousands of high-intent pages.',
+      description: 'MyAibo builds programmatic SEO engines: data modeling, template engineering and indexation pipelines that scale to thousands of high-intent landing pages.',
     },
   },
   {
@@ -782,7 +782,7 @@ export const clusterPages = [
     targetKeywords: ['programmatic SEO agency', 'programmatic SEO services', 'PSEO development infrastructure', 'database driven landing pages'],
     meta: {
       title: 'Topical Authority & Entity SEO | MyAibo SEO',
-      description: 'MyAibo builds pillar-cluster architectures, entity SEO, and PSEO infrastructure that build topical authority the way search engines and AI summarizers actually measure it.',
+      description: 'Pillar-cluster architecture and entity SEO that build topical authority the way Google and AI summarizers measure it. See how MyAibo structures your site.',
     },
   },
   {
@@ -854,7 +854,7 @@ export const clusterPages = [
     targetKeywords: ['AI agent optimization', 'agentic search engine marketing', 'MCP server setup for SEO'],
     meta: {
       title: 'AI Agent Optimization & MCP Server Setup | MyAibo SEO',
-      description: 'MyAibo prepares your website for autonomous AI agents: MCP servers, machine-traversal structured data, and agentic search engine marketing built for the agent era.',
+      description: 'MyAibo prepares your site for autonomous AI agents with MCP servers, machine-readable structured data and agentic search marketing. See what has to change.',
     },
   },
 
@@ -928,7 +928,7 @@ export const clusterPages = [
     targetKeywords: ['high E-E-A-T content creation', 'data-driven B2B content agency', 'content optimized for AI summarization'],
     meta: {
       title: 'Data-Driven Inbound & Original Research | MyAibo Content',
-      description: 'MyAibo builds original research, primary data studies, and E-E-A-T-optimized content: the formats AI answer engines actually cite.',
+      description: 'MyAibo produces original research, primary data studies and E-E-A-T content: the formats AI answer engines cite and B2B buyers trust. See how it works.',
     },
   },
   {
@@ -1220,7 +1220,7 @@ export const clusterPages = [
     targetKeywords: ['n8n workflow developers', 'hire self-hosted n8n consultants', 'open-source enterprise automation'],
     meta: {
       title: 'n8n Workflow Developers & Self-Hosted Automation | MyAibo',
-      description: 'MyAibo builds production-grade, self-hosted n8n automation: Docker/Kubernetes deployments, custom nodes, and AI-augmented workflows with full client IP ownership.',
+      description: 'MyAibo builds self-hosted, production-grade n8n automation: Docker and Kubernetes deployments, custom nodes and AI workflows, with full IP ownership.',
     },
   },
 
@@ -1365,7 +1365,7 @@ export const clusterPages = [
     ],
     targetKeywords: ['custom RAG pipeline development', 'vector database implementation Pinecone', 'secure enterprise LLM access'],
     meta: {
-      title: 'Enterprise RAG Pipelines & Vector Database | MyAibo Full Stack',
+      title: 'Enterprise RAG & Vector Database Architecture | MyAibo',
       description: 'MyAibo engineers production RAG pipelines: ingestion, hybrid retrieval, and permission-enforced generation on Pinecone, Qdrant, pgvector, or Weaviate.',
     },
   },
@@ -1438,7 +1438,7 @@ export const clusterPages = [
     targetKeywords: ['AI solutions integration company', 'connect LLMs to legacy CRMs', 'ASI technical stack consulting'],
     meta: {
       title: 'AI Solutions Integrator (ASI) Operations | MyAibo Full Stack',
-      description: 'MyAibo connects LLMs to Salesforce, SAP, Oracle, HubSpot, and legacy databases via middleware, CDC pipelines, and MCP servers: production integration, not demos.',
+      description: 'MyAibo connects LLMs to Salesforce, SAP, Oracle, HubSpot and legacy databases through middleware, CDC pipelines and MCP servers. Production, not demos.',
     },
   },
   {

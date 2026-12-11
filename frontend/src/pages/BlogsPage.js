@@ -65,7 +65,7 @@ export default function BlogsPage() {
     <>
       <SEO
         title="Blog — AI, Marketing & Technology Insights | MyAibo"
-        description="Expert perspectives on GEO, AEO, SEO, AI automation, and full-stack development from the team building systems that actually compound."
+        description="Practical writing on GEO, AEO, SEO, AI automation and full-stack builds from the MyAibo team, drawn from the systems we run for clients. Start reading here."
         path="/blogs"
       />
       <PrintPage className="pg-blogs" headings={HEADINGS.blogs}>

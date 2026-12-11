@@ -8,6 +8,8 @@
 export const STATIC_CASE_STUDIES = [
   {
     id: 'tms-software-seo-domain-authority',
+    seoTitle: 'TMS SEO Case Study: Domain Authority Doubled | MyAibo',
+    metaDescription: 'How MyAibo doubled domain authority from 7 to 14 for a leading TMS platform, then turned organic search into 74 leads and 10 SQLs in a single quarter.',
     datePublished: '2026-09-30',
     client: 'Leading Transport Management System Software',
     title: 'Domain Authority Doubled in 9 Months',
@@ -61,6 +63,8 @@ export const STATIC_CASE_STUDIES = [
   },
   {
     id: 'consumer-healthcare-gamified-wound-care-app',
+    seoTitle: 'Healthcare App Case Study: Gamified Wound Care | MyAibo',
+    metaDescription: 'How MyAibo re-architected a gamified kids\' wound-care app for a consumer healthcare brand, skipping a 12 to 18 month ML build with zero live AI calls.',
     datePublished: '2026-06-30',
     client: 'Leading Consumer Healthcare Brand',
     title: "A Gamified Kids' App Without an 18-Month ML Build",
@@ -105,6 +109,8 @@ export const STATIC_CASE_STUDIES = [
   },
   {
     id: 'fmcg-nlp-social-listening-sentiment',
+    seoTitle: 'FMCG Case Study: NLP Social Listening | MyAibo',
+    metaDescription: 'How MyAibo built NLP social listening for a leading FMCG company, tracking 500K+ daily brand mentions with 89% sentiment classification accuracy.',
     datePublished: '2026-06-30',
     client: 'Leading FMCG Company',
     title: 'Real-Time Sentiment on 500K+ Daily Mentions',
@@ -149,6 +155,8 @@ export const STATIC_CASE_STUDIES = [
   },
   {
     id: 'payroll-technology-eor-community-strategy',
+    seoTitle: 'Payroll Tech Case Study: EOR Community Growth | MyAibo',
+    metaDescription: 'How MyAibo mapped 100+ LinkedIn groups and Reddit communities so a payroll technology company could reach enterprise EOR buyers in North America.',
     datePublished: '2026-01-12',
     client: 'Leading Payroll Technology Company',
     title: 'A Community Map for the Move Upmarket',

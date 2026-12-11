@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useParams } from "react-router-dom";
 import { Helmet } from "react-helmet";
-import { PrintPage, Faq, CtaSection } from "@/components/print";
+import { PrintPage, Faq, CtaSection, ProofLinks } from "@/components/print";
 import { HEADINGS } from '@/components/print/headings';
 import {
   PillarHero, PillarWhy, PillarAudit, PillarServices, PillarApproach,
@@ -22,7 +22,7 @@ import NotFoundPage from "@/pages/NotFoundPage";
 const seoMetaData = {
   geo: {
     title: "GEO Services in India — Be the Brand AI Recommends | MyAibo",
-    description: "GEO services that structure your brand's presence so ChatGPT, Perplexity, and Google SGE cite you by name. MyAibo GEO clients in India see +340% AI citation growth.",
+    description: "GEO services that get ChatGPT, Perplexity and Google AI Overviews to cite your brand by name. MyAibo's GEO clients in India see +340% AI citation growth.",
     keywords: ['GEO services', 'GEO services in India', 'GEO services provider', 'generative engine optimization', 'managed GEO services'],
   },
   aeo: {
@@ -31,8 +31,8 @@ const seoMetaData = {
     keywords: ['AEO services', 'answer engine optimization', 'featured snippet optimization', 'PAA optimization'],
   },
   seo: {
-    title: "SEO Services in India — Organic Authority That Lasts | MyAibo",
-    description: "SEO services including D2C SEO — technical SEO, keyword architecture, and link equity built to compound. MyAibo SEO clients see +280% organic growth and 11x ROI over paid search.",
+    title: "SEO Services in India: Organic Authority | MyAibo",
+    description: "SEO services in India, D2C included: technical SEO, keyword architecture and link equity built to compound. Clients see +280% organic growth and 11x ROI.",
     keywords: ['SEO services', 'SEO services India', 'D2C SEO services', 'technical SEO agency'],
   },
   'content-marketing': {
@@ -42,7 +42,7 @@ const seoMetaData = {
   },
   'ai-automations': {
     title: "AI Automation Services — Custom AI Agents | MyAibo",
-    description: "Production-grade AI agents for lead capture, support, outreach, and ops workflows. Cut manual effort by 70% without adding headcount.",
+    description: "Production-grade AI agents for lead capture, support, outreach and ops workflows. Cut manual effort by 70% without adding headcount. See how MyAibo builds them.",
     keywords: ['AI automation services', 'AI agents', 'custom AI ML solutions', 'AI ML solutions'],
   },
   'full-stack': {
@@ -106,6 +106,7 @@ export default function ServicePage() {
         <PillarProcess data={data} />
         <PillarDeliverables data={data} />
         <PillarOutcomes data={data} />
+        <ProofLinks page={page} />
         <Faq key={slug} items={data.pillarFaq} page={page} />
         <CtaSection page={page} />
       </PrintPage>
