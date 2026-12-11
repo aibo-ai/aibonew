@@ -140,7 +140,7 @@ export default function BlogPage() {
           <div className="wrap">
             <Crumb items={[{ label: 'Home', to: '/' }, { label: 'Blog', to: '/blogs' }, { label: blog.title }]} />
             <p className="kicker">{blog.category || 'Blog'}</p>
-            <h1 className="display" id="h-hero">{blog.title}</h1>
+            <h1 className="display" id="h-hero">{seo.h1 || blog.title}</h1>
             {blog.excerpt && <p className="lead">{blog.excerpt}</p>}
             <p className="byline">
               {blog.author && <span>By <b>{blog.author}</b></span>}

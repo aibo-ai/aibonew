@@ -23,7 +23,7 @@ export const clusterPages = [
     pillarName: 'Generative Engine Optimization',
     subLabel: 'LLM Optimization Company',
     eyebrow: 'Generative Engine Optimization · LLM Optimization Services',
-    h1: 'LLM Optimization Services That Make Your Brand the Answer, Not a Footnote',
+    h1: 'LLM Optimization Services That Make Your Brand the Answer',
     heroBody:
       'MyAibo repositions enterprise brands as authoritative, consistently-cited entities inside LLM training pipelines and RAG stacks: through entity disambiguation, multi-source co-citation architecture, and semantic gap analysis against benchmark LLM outputs.',
     primaryCta: 'Book an LLMO Discovery Call',
@@ -96,7 +96,7 @@ export const clusterPages = [
     pillarName: 'Generative Engine Optimization',
     subLabel: 'Perplexity, Gemini & ChatGPT Optimization',
     eyebrow: 'Generative Engine Optimization · Platform-Specific AI Citation Strategy',
-    h1: 'Get Cited on Perplexity, ChatGPT Search, Google AI Overviews and Claude: Before Your Competitor Does',
+    h1: 'Get Cited on Perplexity, ChatGPT, AI Overviews and Claude First',
     heroBody:
       "MyAibo builds platform-specific AI citation strategies for Perplexity, ChatGPT Search, Google Gemini Overview, and Claude: the four answer environments buyers check before visiting any vendor site. We map each platform's real retrieval architecture and position your content, entities, and structured data to be systematically selected as a source.",
     primaryCta: 'Get Your AI Citation Readiness Score',
@@ -176,7 +176,7 @@ export const clusterPages = [
     pillarName: 'Generative Engine Optimization',
     subLabel: 'Zero-Click & Synthetic Traffic Strategy',
     eyebrow: 'Generative Engine Optimization · Zero-Click & Synthetic Visibility',
-    h1: 'Zero-Click Visibility Optimization: Win the Search Query Without Waiting for the Click',
+    h1: 'Zero-Click Visibility: Win the Search Without Waiting for the Click',
     heroBody:
       'Over 60% of Google searches now end without a click. MyAibo engineers zero-click visibility: positioning your brand inside the answer itself and tracking an AI Visibility Index across the synthetic search surfaces where commercial intent actually lives.',
     primaryCta: 'Audit Your Zero-Click Brand Exposure',
@@ -411,7 +411,7 @@ export const clusterPages = [
     pillarName: 'Generative Engine Optimization',
     subLabel: 'Wikipedia Page Creation & Management',
     eyebrow: 'Generative Engine Optimization · Wikipedia Notability & Article Management',
-    h1: "Your Company Clears Wikipedia's Bar for Notability. It Still Doesn't Have a Page.",
+    h1: "Your Company Meets Wikipedia's Notability Bar. Where's Its Page?",
     heroBody:
       "Wikipedia is the single most-cited unstructured source on the open web, and increasingly, the reference layer AI systems consult before a customer, investor, or journalist ever reaches your site. If your company or founder doesn't have a compliant, properly sourced article, that space isn't empty. It's either missing entirely or being filled by whoever gets there first.",
     primaryCta: 'Get a Free Wikipedia Notability Assessment',
@@ -500,7 +500,7 @@ export const clusterPages = [
     pillarName: 'Answer Engine Optimization',
     subLabel: 'LLM Bot Compliance & llms.txt',
     eyebrow: 'Answer Engine Optimization · LLM Bot Compliance & Crawler Governance',
-    h1: 'llms.txt Configuration and AI Crawler Governance: Control How LLMs Access Your Content',
+    h1: 'llms.txt and AI Crawler Governance: Control How LLMs Use Your Content',
     heroBody:
       'Most organizations have zero governance over what LLM crawlers scrape or exclude. MyAibo builds complete bot-compliance frameworks, llms.txt, bot-specific robots.txt, rate limiting, and legal documentation, giving your team both control and defensibility.',
     primaryCta: 'Request an AI Crawler Compliance Audit',
@@ -572,7 +572,7 @@ export const clusterPages = [
     pillarName: 'Answer Engine Optimization',
     subLabel: 'Semantic FAQ & Knowledge Graph Schema',
     eyebrow: 'Answer Engine Optimization · Semantic Schema Engineering',
-    h1: 'Advanced FAQ Schema and Knowledge Graph Optimization That Makes Your Content Machine-Extractable',
+    h1: 'FAQ Schema and Knowledge Graph Optimization for Machine Extraction',
     heroBody:
       "MyAibo turns your existing content into machine-readable knowledge, FAQ schema, HowTo markup, and full knowledge graph optimization, so Google's AI Overviews, Perplexity, and any LLM can select, extract, and cite your answers precisely.",
     primaryCta: 'Get a Structured Data Architecture Review',
@@ -647,7 +647,7 @@ export const clusterPages = [
     pillarName: 'Search Engine Optimization',
     subLabel: 'Programmatic SEO Engine',
     eyebrow: 'Search Engine Optimization · Programmatic SEO Infrastructure',
-    h1: 'Programmatic SEO Setup for SaaS: Scale to Thousands of High-Intent Landing Pages Without Manual Content Production',
+    h1: 'Programmatic SEO for SaaS: Scale to Thousands of High-Intent Pages',
     heroBody:
       "MyAibo builds production-grade programmatic SEO engines for SaaS and marketplaces, data modeling, template engineering, URL structure, automated linking, and indexation monitoring, delivering compounding traffic manual content teams can't reach.",
     primaryCta: 'Request a Programmatic SEO Architecture Session',
@@ -719,7 +719,7 @@ export const clusterPages = [
     pillarName: 'Search Engine Optimization',
     subLabel: 'Topical Authority & Entity SEO',
     eyebrow: 'Search Engine Optimization · Topical Authority & Entity Architecture',
-    h1: 'Topical Authority and Entity SEO: Rank for Your Core Category Terms, Not Just the Long Tail',
+    h1: 'Topical Authority and Entity SEO: Win Your Core Category Terms',
     heroBody:
       'MyAibo combines entity-based content architecture, database-driven page systems, and topical clustering: the signals search engines and AI summarizers use to detect genuine category expertise. We build the systems, not the spreadsheets.',
     primaryCta: 'Schedule a Topical Authority Audit',
@@ -791,7 +791,7 @@ export const clusterPages = [
     pillarName: 'Search Engine Optimization',
     subLabel: 'AI Agent Optimization',
     eyebrow: 'Search Engine Optimization · Agentic Web Optimization',
-    h1: 'AI Agent Optimization: Prepare Your Website for the Era of Autonomous Browsing Bots',
+    h1: 'AI Agent Optimization: Get Your Site Ready for Autonomous Bots',
     heroBody:
       'Autonomous AI agents now browse, compare, and buy on behalf of humans. MyAibo makes your site legible and actionable to them, from MCP server setup to structured data agents can traverse unassisted.',
     primaryCta: 'Request an Agentic Web Readiness Assessment',
@@ -865,7 +865,7 @@ export const clusterPages = [
     pillarName: 'Content Marketing',
     subLabel: 'Data-Driven Inbound & Original Research',
     eyebrow: 'Content Marketing · E-E-A-T & Original Research Strategy',
-    h1: 'High E-E-A-T Content Creation That Earns AI Citations and Converts B2B Buyers',
+    h1: 'High E-E-A-T Content That Earns AI Citations and Converts B2B Buyers',
     heroBody:
       "MyAibo is a data-driven B2B content agency building original research, primary data studies, and expert-attributed content: the formats Google's E-E-A-T framework and LLM citation engines favor. We build the data that makes your brand the primary source AI cites.",
     primaryCta: 'Request a Content Authority Audit',
@@ -937,7 +937,7 @@ export const clusterPages = [
     pillarName: 'Content Marketing',
     subLabel: 'Multi-Channel B2B SaaS Growth Loops',
     eyebrow: 'Content Marketing · B2B SaaS Growth Systems',
-    h1: 'B2B SaaS Growth Strategy: Build Self-Reinforcing Product-Led Content Marketing Loops That Compound',
+    h1: 'B2B SaaS Growth Strategy: Product-Led Content Loops That Compound',
     heroBody:
       'MyAibo engineers SaaS growth loops: content, distribution, SEO, and product touchpoints that compound acquisition rather than scaling linearly with spend.',
     primaryCta: 'Map Your SaaS Growth Loop Architecture',
@@ -1011,7 +1011,7 @@ export const clusterPages = [
     pillarName: 'AI Automation',
     subLabel: 'AIAA Operational Auditing',
     eyebrow: 'AI Automation · Operations Audit & Workflow Intelligence',
-    h1: 'AI Automation Agency Solutions: Audit Your Operations Before Automating the Wrong Workflows',
+    h1: 'AI Automation Agency: Audit Your Operations Before You Automate',
     heroBody:
       "Most automation initiatives fail because the workflow underneath is broken. MyAibo's AIAA audit maps your process landscape and designs the automation architecture before any code is written.",
     primaryCta: 'Request an AIAA Operations Audit',
@@ -1084,7 +1084,7 @@ export const clusterPages = [
     pillarName: 'AI Automation',
     subLabel: 'Agentic Workflow & Multi-Agent Orchestration',
     eyebrow: 'AI Automation · Agentic Workflow Architecture',
-    h1: 'Multi-Agent Workflow Architecture: Move from Sequential Automation to Autonomous Business Operations',
+    h1: 'Multi-Agent Workflow Architecture for Autonomous Business Operations',
     heroBody:
       'MyAibo designs multi-agent systems with CrewAI, LangChain, LangGraph, and custom frameworks: autonomous operations that plan, delegate, execute, and verify without sequential handoffs.',
     primaryCta: 'Request an Agentic Architecture Consultation',
@@ -1156,7 +1156,7 @@ export const clusterPages = [
     pillarName: 'AI Automation',
     subLabel: 'Production-Grade n8n Automation',
     eyebrow: 'AI Automation · Open-Source Enterprise Automation · n8n',
-    h1: 'n8n Workflow Developers Who Build Self-Hosted, Production-Grade Automation Infrastructure',
+    h1: 'n8n Workflow Developers for Self-Hosted, Production-Grade Automation',
     heroBody:
       "MyAibo's n8n engineers deploy self-hosted, production-grade automation: the cost efficiency and data sovereignty of open source without the operational overhead of running it in-house.",
     primaryCta: 'Book an n8n Architecture Discovery Session',
@@ -1231,7 +1231,7 @@ export const clusterPages = [
     pillarName: 'Full Stack Development',
     subLabel: 'AI-Native & Generative UI Development',
     eyebrow: 'Full Stack Development · AI-Native Engineering',
-    h1: 'AI-Native Software Engineers Who Build Next.js Applications With Generative UI From Day One',
+    h1: 'AI-Native Engineers Building Next.js Apps With Generative UI',
     heroBody:
       'MyAibo builds Next.js applications where AI is architected in from the start: generative UI, streaming responses, and LLM integration using the Vercel AI SDK, LangChain, and custom orchestration.',
     primaryCta: 'Start Your AI Application Build',
@@ -1303,7 +1303,7 @@ export const clusterPages = [
     pillarName: 'Full Stack Development',
     subLabel: 'Enterprise RAG & Vector Database',
     eyebrow: 'Full Stack Development · RAG Engineering & Vector Database Infrastructure',
-    h1: 'Custom RAG Pipeline Development: Secure Enterprise LLM Access to Your Private Knowledge Base',
+    h1: 'Custom RAG Pipeline Development for Secure Enterprise LLM Access',
     heroBody:
       'MyAibo engineers production RAG pipelines giving enterprise LLM apps accurate, secure access to private knowledge: document ingestion, chunking, vector database, retrieval, and citation-grounded generation.',
     primaryCta: 'Request a RAG Architecture Assessment',
@@ -1375,7 +1375,7 @@ export const clusterPages = [
     pillarName: 'Full Stack Development',
     subLabel: 'AI Solutions Integrator (ASI)',
     eyebrow: 'Full Stack Development · AI Solutions Integration',
-    h1: 'Connect LLMs to Legacy CRMs and Enterprise Systems: AI Solutions Integrator (ASI) Services',
+    h1: 'Connect LLMs to Legacy CRMs and Enterprise Systems: ASI Services',
     heroBody:
       'MyAibo connects LLM capability to the legacy systems and databases where your business data actually lives: middleware, API layers, and transformation pipelines, without migrating your existing infrastructure.',
     primaryCta: 'Request an ASI Technical Stack Consultation',
@@ -1447,7 +1447,7 @@ export const clusterPages = [
     pillarName: 'Full Stack Development',
     subLabel: 'Fractional AI Engineering & CTO',
     eyebrow: 'Full Stack Development · Fractional Technical Leadership',
-    h1: 'Fractional CTO for AI Startups: On-Demand Technical Leadership Without the Full-Time Hire',
+    h1: 'Fractional CTO for AI Startups: Leadership Without the Full-Time Hire',
     heroBody:
       'MyAibo provides fractional CTO and ML engineering leadership for AI startups that need senior architecture, hiring, and fundraising support, without the 12–18 month search and full-time cost of an executive hire.',
     primaryCta: 'Schedule a Fractional CTO Consultation',

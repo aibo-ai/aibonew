@@ -86,7 +86,8 @@ function StaticCaseStudy({ study }) {
       <CaseStudyView
         path={path}
         crumb={study.industry}
-        title={heading}
+        title={study.title}
+        clientLine={study.client}
         excerpt={study.excerpt}
         industry={study.industry}
         service={study.service}
