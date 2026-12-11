@@ -55,9 +55,19 @@ function unwrapEmptyLinks(html) {
   });
 }
 
-/** Normalises internal links inside CMS-authored post HTML. */
+// The CMS editor leaves blank headings (<h2><br></h2>) where an author pressed
+// Enter. Crawlers read the first one as the page's H2 and report it as
+// missing, so drop headings with no text.
+function dropEmptyHeadings(html) {
+  return html.replace(/<h([1-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi, (all, level, inner) => {
+    const text = inner.replace(/<[^>]*>/g, '').replace(/&nbsp;|\s/g, '');
+    return text ? all : '';
+  });
+}
+
+/** Normalises internal links and tidies headings inside CMS-authored post HTML. */
 export default function cleanPostHtml(html) {
   if (!html) return html;
   const fixed = html.replace(/href=(["'])(.*?)\1/gi, (all, q, href) => `href=${q}${fixHref(href)}${q}`);
-  return unwrapEmptyLinks(fixed);
+  return dropEmptyHeadings(unwrapEmptyLinks(fixed));
 }

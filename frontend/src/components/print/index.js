@@ -159,6 +159,30 @@ export function CtaSection({ page }) {
   );
 }
 
+/** A titled grid of short cards. Each item: { n, title, text, to?, cta? }. */
+export function InfoCards({ id, name, lead, pay, intro, items, className = "" }) {
+  if (!items || items.length === 0) return null;
+  return (
+    <section className={`sec ${className}`.trim()} id={id} aria-labelledby={`h-${id}`}>
+      <div className="wrap">
+        <SecHead id={`h-${id}`} name={name} lead={lead} pay={pay}>
+          {intro && <p className="intro">{intro}</p>}
+        </SecHead>
+        <div className="proof info">
+          {items.map((it) => (
+            <article className="card proof-card info-card" key={it.title}>
+              {it.n && <p className="n">{it.n}</p>}
+              <h4>{it.to ? <Link to={it.to}>{it.title}</Link> : it.title}</h4>
+              <p className="t">{it.text}</p>
+              {it.to && <TextLink to={it.to}>{it.cta || "Learn more"}</TextLink>}
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /** "Results" block on service pages: links to the matching case studies and
  *  any further reading, so proof pages get links from where buyers arrive. */
 export function ProofLinks({ page }) {

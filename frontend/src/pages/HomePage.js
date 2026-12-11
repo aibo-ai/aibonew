@@ -25,7 +25,7 @@ export default function HomePage() {
     <>
       <SEO
         title="AI Marketing & GEO Agency in India | MyAibo"
-        description="MyAibo is a Bengaluru-based AI marketing and technology agency — GEO, AEO, SEO, content, automation, and full-stack development for brands in India and beyond."
+        description="MyAibo, a Bengaluru AI marketing and tech agency for GEO, AEO, SEO, content, automation and full-stack builds, serving brands in India and beyond."
         path="/"
         keywords={[
           'AI marketing agency India',

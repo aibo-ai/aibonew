@@ -1,7 +1,7 @@
 import { useEffect, useState, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '@/components/SEO';
-import { PrintPage, Crumb, SecHead, CtaSection, ArrowRight } from '@/components/print';
+import { PrintPage, Crumb, SecHead, CtaSection, ArrowRight, InfoCards } from '@/components/print';
 import { HEADINGS } from '@/components/print/headings';
 import { metricLabel, splitMetrics, headlineOf } from '@/components/print/company/caseStudy';
 import { BACKEND_URL } from '@/lib/constants';
@@ -49,6 +49,15 @@ function CaseStudyCard({ study }) {
     </article>
   );
 }
+
+const HOW_WE_MEASURE = [
+  { n: 'Marketing results', title: 'Search, AI visibility and demand', to: '/solutions/seo', cta: 'See SEO services',
+    text: 'For SEO, GEO and content work we track rankings, domain authority, organic sessions, AI citations and the leads that follow, against a baseline taken before we start.' },
+  { n: 'Technical results', title: 'Products and automations in production', to: '/solutions/full-stack', cta: 'See full-stack services',
+    text: 'For engineering and AI automation projects we report what shipped, who uses it and what it changed: hours saved, data processed or engagement gained.' },
+  { n: 'Your project', title: 'Results you can verify', to: '/contact', cta: 'Book a strategy session',
+    text: 'Want numbers like these for your business? Book a free 30-minute session and we will show you where the biggest gain is likely to come from.' },
+];
 
 export default function CaseStudiesPage() {
   const [cmsCaseStudies, setCmsCaseStudies] = useState([]);
@@ -108,6 +117,15 @@ export default function CaseStudiesPage() {
             )}
           </div>
         </section>
+
+        <InfoCards
+          id="measure"
+          name="How we measure"
+          lead="Numbers agreed"
+          pay="up front."
+          intro="Each case study below follows the same pattern: the problem the client brought us, what we built or changed, and the measured result over a stated timeframe."
+          items={HOW_WE_MEASURE}
+        />
 
         <CtaSection page="/case-studies" />
       </PrintPage>

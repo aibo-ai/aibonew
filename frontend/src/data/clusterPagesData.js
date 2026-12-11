@@ -636,7 +636,7 @@ export const clusterPages = [
     targetKeywords: ['advanced FAQ schema setup', 'knowledge graph optimization', 'structured data for LLMs'],
     meta: {
       title: 'FAQ Schema & Knowledge Graph Engineering | MyAibo AEO',
-      description: 'MyAibo builds FAQ, HowTo, Speakable, and knowledge-graph entity schema so AI Overviews, Perplexity, and any LLM can extract and cite your content precisely.',
+      description: 'FAQ, HowTo, Speakable and knowledge-graph schema built so AI Overviews, Perplexity and other LLMs can extract and cite your content precisely.',
     },
   },
 
@@ -719,7 +719,7 @@ export const clusterPages = [
     pillarName: 'Search Engine Optimization',
     subLabel: 'Topical Authority & Entity SEO',
     eyebrow: 'Search Engine Optimization · Topical Authority & Entity Architecture',
-    h1: 'Programmatic SEO Agency Services: Database-Driven Landing Pages That Build Topical Authority at Scale',
+    h1: 'Topical Authority and Entity SEO: Rank for Your Core Category Terms, Not Just the Long Tail',
     heroBody:
       'MyAibo combines entity-based content architecture, database-driven page systems, and topical clustering: the signals search engines and AI summarizers use to detect genuine category expertise. We build the systems, not the spreadsheets.',
     primaryCta: 'Schedule a Topical Authority Audit',
@@ -854,7 +854,7 @@ export const clusterPages = [
     targetKeywords: ['AI agent optimization', 'agentic search engine marketing', 'MCP server setup for SEO'],
     meta: {
       title: 'AI Agent Optimization & MCP Server Setup | MyAibo SEO',
-      description: 'MyAibo prepares your site for autonomous AI agents with MCP servers, machine-readable structured data and agentic search marketing. See what has to change.',
+      description: 'Get your site ready for autonomous AI agents with MCP servers, machine-readable structured data and agentic search marketing. See what must change.',
     },
   },
 
@@ -1147,7 +1147,7 @@ export const clusterPages = [
     targetKeywords: ['agentic AI solutions for enterprise', 'multi-agent workflows CrewAI LangChain', 'autonomous business operations'],
     meta: {
       title: 'Multi-Agent Workflow Consulting | MyAibo AI Automation',
-      description: 'MyAibo designs production multi-agent systems with CrewAI, LangGraph, and LangChain: safeguards, evaluation, and enterprise integration built in from day one.',
+      description: 'Production multi-agent systems built on CrewAI, LangGraph and LangChain, with safeguards, evaluation and enterprise integration from day one.',
     },
   },
   {
@@ -1438,7 +1438,7 @@ export const clusterPages = [
     targetKeywords: ['AI solutions integration company', 'connect LLMs to legacy CRMs', 'ASI technical stack consulting'],
     meta: {
       title: 'AI Solutions Integrator (ASI) Operations | MyAibo Full Stack',
-      description: 'MyAibo connects LLMs to Salesforce, SAP, Oracle, HubSpot and legacy databases through middleware, CDC pipelines and MCP servers. Production, not demos.',
+      description: 'We connect LLMs to Salesforce, SAP, Oracle, HubSpot and legacy databases using middleware, CDC pipelines and MCP servers. Production, not demos.',
     },
   },
   {

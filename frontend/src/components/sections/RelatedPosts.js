@@ -62,16 +62,19 @@ function bestSolutionMatch(blog) {
   return CATEGORY_TO_SOLUTION.find((c) => c.test.test(blog.category)) || null;
 }
 
-// Scores every other published post by shared tags, falling back to shared
-// category, so posts with no tags yet (common right after publish) still
-// cluster with same-category siblings instead of showing nothing.
+const postDate = (p) => new Date(p.published_at || p.created_at || 0);
+
+// Picks up to `max` posts: the closest tag/category match first, then the
+// posts published just before and after this one, then further matches.
+// Using the date neighbours means every post gets linked from at least two
+// others, instead of the newest posts collecting all the links.
 function pickRelated(currentBlog, allBlogs, max = 3) {
   const currentTags = new Set(
     (Array.isArray(currentBlog.tags) ? currentBlog.tags : []).map((t) => t.toLowerCase().trim())
   );
+  const others = allBlogs.filter((b) => b.slug !== currentBlog.slug);
 
-  const scored = allBlogs
-    .filter((b) => b.slug !== currentBlog.slug)
+  const scored = others
     .map((b) => {
       const tags = Array.isArray(b.tags) ? b.tags : [];
       const sharedTags = tags.filter((t) => currentTags.has(t.toLowerCase().trim())).length;
@@ -79,20 +82,24 @@ function pickRelated(currentBlog, allBlogs, max = 3) {
       return { post: b, score: sharedTags * 2 + sameCategory };
     })
     .filter((s) => s.score > 0)
-    .sort((a, b) => b.score - a.score || new Date(b.post.published_at || b.post.created_at) - new Date(a.post.published_at || a.post.created_at));
+    .sort((a, b) => b.score - a.score || postDate(b.post) - postDate(a.post))
+    .map((s) => s.post);
 
-  const related = scored.slice(0, max).map((s) => s.post);
+  // Chronological ring of all posts, wrapping round at the ends.
+  const ring = [...allBlogs].sort((a, b) => postDate(b) - postDate(a));
+  const at = ring.findIndex((b) => b.slug === currentBlog.slug);
+  const neighbours = at === -1 || ring.length < 2
+    ? []
+    : [ring[(at + 1) % ring.length], ring[(at - 1 + ring.length) % ring.length]];
 
-  // Not enough tag/category matches yet — fill with the most recent other
-  // posts so the section never renders empty.
-  if (related.length < max) {
-    const usedSlugs = new Set(related.map((p) => p.slug));
-    const recent = allBlogs
-      .filter((b) => b.slug !== currentBlog.slug && !usedSlugs.has(b.slug))
-      .sort((a, b) => new Date(b.published_at || b.created_at) - new Date(a.published_at || a.created_at));
-    related.push(...recent.slice(0, max - related.length));
-  }
-
+  const related = [];
+  const add = (p) => {
+    if (p && p.slug !== currentBlog.slug && related.length < max && !related.some((r) => r.slug === p.slug)) related.push(p);
+  };
+  add(scored[0]);
+  neighbours.forEach(add);
+  scored.slice(1).forEach(add);
+  [...others].sort((a, b) => postDate(b) - postDate(a)).forEach(add);
   return related;
 }
 

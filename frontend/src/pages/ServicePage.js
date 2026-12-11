@@ -21,13 +21,13 @@ import NotFoundPage from "@/pages/NotFoundPage";
 
 const seoMetaData = {
   geo: {
-    title: "GEO Services in India — Be the Brand AI Recommends | MyAibo",
-    description: "GEO services that get ChatGPT, Perplexity and Google AI Overviews to cite your brand by name. MyAibo's GEO clients in India see +340% AI citation growth.",
+    title: "GEO Services India: Be the Brand AI Recommends | MyAibo",
+    description: "GEO services that get ChatGPT, Perplexity and AI Overviews to cite your brand by name. Our GEO clients in India see +340% growth in AI citations.",
     keywords: ['GEO services', 'GEO services in India', 'GEO services provider', 'generative engine optimization', 'managed GEO services'],
   },
   aeo: {
     title: "AEO Services — Own Position Zero | MyAibo",
-    description: "AEO services that win featured snippets, PAA boxes, and voice answers before competitors. MyAibo AEO drives +280% PAA ownership and +47 new snippets per client.",
+    description: "AEO that wins featured snippets, PAA boxes and voice answers first. MyAibo clients see +280% PAA ownership and +47 new featured snippets each.",
     keywords: ['AEO services', 'answer engine optimization', 'featured snippet optimization', 'PAA optimization'],
   },
   seo: {
@@ -42,7 +42,7 @@ const seoMetaData = {
   },
   'ai-automations': {
     title: "AI Automation Services — Custom AI Agents | MyAibo",
-    description: "Production-grade AI agents for lead capture, support, outreach and ops workflows. Cut manual effort by 70% without adding headcount. See how MyAibo builds them.",
+    description: "Production AI agents for lead capture, support, outreach and ops. Cut manual effort by 70% without adding headcount. See how MyAibo builds them.",
     keywords: ['AI automation services', 'AI agents', 'custom AI ML solutions', 'AI ML solutions'],
   },
   'full-stack': {
