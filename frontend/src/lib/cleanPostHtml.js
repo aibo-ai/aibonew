@@ -17,8 +17,15 @@ function internalPath(href) {
   return m[1] || '/';
 }
 
+// Every booking link goes to the one Calendly page. Older posts used Google
+// Calendar, a calendar.app.google short link and an Outlook booking page,
+// which redirect or are blocked for crawlers (SEO PRD, R11).
+const BOOKING_URL = 'https://calendly.com/myaibo-info';
+const BOOKING_LINK = /^https?:\/\/(?:calendar\.app\.google\/|calendar\.google\.com\/calendar\/[^\s]*appointments|outlook\.office365\.com\/book\/|(?:www\.)?calendly\.com\/)/i;
+
 function fixHref(href) {
   let out = href.trim();
+  if (BOOKING_LINK.test(out)) return BOOKING_URL;
   const local = internalPath(out);
   if (local !== null) out = local;
   if (!out.startsWith('/')) return out;
