@@ -23,9 +23,17 @@ function internalPath(href) {
 const BOOKING_URL = 'https://calendly.com/myaibo-info';
 const BOOKING_LINK = /^https?:\/\/(?:calendar\.app\.google\/|calendar\.google\.com\/calendar\/[^\s]*appointments|outlook\.office365\.com\/book\/|(?:www\.)?calendly\.com\/)/i;
 
+// Outbound links whose pages have moved. Point straight at the new address
+// so readers and crawlers skip the 301 (SEO PRD, R11).
+const MOVED_LINKS = {
+  'https://www.mondaq.com/why-should-founders-assign-ip-to-the-company-before-raising-a-funding-round/1838034':
+    'https://www.legal500.com/intelligence/india/intellectual-property/why-should-founders-assign-ip-to-the-company-before-raising-a-funding-round',
+};
+
 function fixHref(href) {
   let out = href.trim();
   if (BOOKING_LINK.test(out)) return BOOKING_URL;
+  if (MOVED_LINKS[out]) return MOVED_LINKS[out];
   const local = internalPath(out);
   if (local !== null) out = local;
   if (!out.startsWith('/')) return out;

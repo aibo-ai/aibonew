@@ -42,7 +42,7 @@ export default function HomeMarketing() {
       </div>
 
       <div className="surf">
-        <img className="surf-wave print" src="/home/wave.webp" width="1920" height="880" loading="lazy" alt="" />
+        <img className="surf-wave print" src="/home/wave.webp" width="1600" height="733" loading="lazy" alt="" />
         <div className="wrap surf-in">
           <figure className="answer">
             <div className="answer-top"><span>chatgpt.com</span><span className="chip">Live</span></div>

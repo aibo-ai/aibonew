@@ -6,6 +6,7 @@ import { PrintPage, Crumb, CtaSection, TextLink } from '@/components/print';
 import { BACKEND_URL } from '@/lib/constants';
 import { canonicalSlug } from '@/lib/slug';
 import cleanPostHtml from '@/lib/cleanPostHtml';
+import optimizedImage from '@/lib/optimizedImage';
 import { BLOG_SEO } from '@/data/blogSeo';
 import { BLOG_RELATED } from '@/data/internalLinks';
 import '@/components/print/company/blog.css';
@@ -156,7 +157,18 @@ export default function BlogPage() {
         {/* Article: the body keeps the site's .prose styling */}
         <section className="article paper-white">
           <div className="wrap">
-            {blog.featured_image && <img className="feature" src={blog.featured_image} alt={blog.title} />}
+            {blog.featured_image && (
+              <img
+                className="feature"
+                src={optimizedImage(blog.featured_image)}
+                alt={blog.title}
+                decoding="async"
+                // If the optimizer is unavailable, fall back to the original file.
+                onError={(e) => {
+                  if (e.currentTarget.src !== blog.featured_image) e.currentTarget.src = blog.featured_image;
+                }}
+              />
+            )}
             <article className="prose" dangerouslySetInnerHTML={{ __html: cleanPostHtml(blog.content) }} />
             <div className="post-foot">
               <Link className="link" to="/blogs"><ArrowLeft /> All posts</Link>
