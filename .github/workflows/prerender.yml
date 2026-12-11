@@ -8,6 +8,7 @@ on:
       - new-design
     paths:
       - "frontend/src/**"
+      - "frontend/public/**"
       - "frontend/scripts/prerender.js"
       - "frontend/package.json"
       - "frontend/.gitignore"
@@ -56,7 +57,11 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git config rebase.autoStash true
           git add -f build
-          git diff --cached --quiet || git commit -m "chore: update built + prerendered output [skip ci]"
+          # No "[skip ci]" here: Vercel must deploy this commit, because it is the one
+          # that carries the freshly built site. It cannot retrigger this workflow:
+          # pushes made with GITHUB_TOKEN don't start workflows, and build/ isn't
+          # in the paths filter above.
+          git diff --cached --quiet || git commit -m "chore: update built + prerendered output"
           for i in 1 2 3 4 5; do
             git pull --rebase origin ${{ github.ref_name }} && git push && break
             echo "Push rejected, retrying ($i)..."
